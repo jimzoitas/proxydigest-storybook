@@ -1,5 +1,0 @@
-import{j as e,aR as s,aV as i}from"./iframe-CNrmOxUU.js";import{useMDXComponents as o}from"./index-BQnYe3A6.js";import{a as r,s as l}from"./skill-document-EfspJjAH.js";import"./preload-helper-PPVm8Dsz.js";function a(t){const n={code:"code",p:"p",...o(),...t.components};return e.jsxs(e.Fragment,{children:[e.jsx(s,{title:"Guidance/Skills/Repository/Migrate Data Table"}),`
-`,e.jsx(n.p,{children:"Complete repository table workflow. Current DTCG ownership and Tailwind-compatible presentation guidance takes precedence over historical examples; preserve the shared engine, generated numeric defaults and public compatibility."}),`
-`,e.jsxs(n.p,{children:["Source: ",e.jsx(n.code,{children:".claude/skills/migrate-data-table/SKILL.md"}),"."]}),`
-`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Skills overview"}),`
-`,e.jsx(i,{options:l,children:r(".claude/skills/migrate-data-table/SKILL.md")})]})}function u(t={}){const{wrapper:n}={...o(),...t.components};return n?e.jsx(n,{...t,children:e.jsx(a,{...t})}):a(t)}export{u as default};
