@@ -1,0 +1,1 @@
+import{u as o,k as r,r as i,l as n,A as u,m as c}from"./iframe-BPqeFqF_.js";function m(){const t=o(),{setFormulaFormValues:s}=r();return i.useCallback(({project:e,kind:a="single"}={})=>{s({project:e,creationKind:a}),t(n(u.CREATE)),t(c())},[t,s])}export{m as u};

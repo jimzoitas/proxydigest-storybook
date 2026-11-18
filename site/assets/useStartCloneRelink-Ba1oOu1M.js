@@ -1,0 +1,1 @@
+import{u as o,r as e,bC as n}from"./iframe-BPqeFqF_.js";import{C}from"./cloneRelink.options-Bhm7qUOK.js";function u(t){const s=o();return{startClone:e.useCallback((a,r=C)=>{s(n({source:a,entryPoint:t,action:r}))},[s,t])}}export{u};
