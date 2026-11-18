@@ -1,0 +1,5 @@
+import{j as e,aR as r,aS as c}from"./iframe-DtSphGVc.js";import{useMDXComponents as s}from"./index-wqlJ1FSL.js";import{s as i,a}from"./skill-document-CWvWQjW0.js";import"./preload-helper-PPVm8Dsz.js";function o(t){const n={code:"code",p:"p",...s(),...t.components};return e.jsxs(e.Fragment,{children:[e.jsx(r,{title:"Guidance/Agent Guidance"}),`
+`,e.jsx(n.p,{children:"Complete repository-owned design-system instructions. Current user instructions and applicable repository guidance take precedence. Inclusion here does not claim that this workflow or all its checks have been executed."}),`
+`,e.jsxs(n.p,{children:["Source: ",e.jsx(n.code,{children:"docs/digest-factory/README.md"}),"."]}),`
+`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Digest Factory skills"}),`
+`,e.jsx(c,{options:a,children:i("docs/digest-factory/README.md")})]})}function m(t={}){const{wrapper:n}={...s(),...t.components};return n?e.jsx(n,{...t,children:e.jsx(o,{...t})}):o(t)}export{m as default};

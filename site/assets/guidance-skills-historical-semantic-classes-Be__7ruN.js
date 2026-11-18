@@ -1,5 +1,0 @@
-import{j as e,aR as r,aV as i}from"./iframe-BUYvqojb.js";import{useMDXComponents as o}from"./index-DSifiW6l.js";import{a,s as c}from"./skill-document-9cs9TIWR.js";import"./preload-helper-PPVm8Dsz.js";function t(n){const s={code:"code",p:"p",...o(),...n.components};return e.jsxs(e.Fragment,{children:[e.jsx(r,{title:"Guidance/Skills/Historical/Semantic Classes"}),`
-`,e.jsx(s.p,{children:"Historical instructions, retained for context. Use the current Create Token and Systemize Repo skills for canonical DTCG authoring, Base UI and owner-safe Tailwind exports. Historical sources and unowned utility mappings are not the current contract."}),`
-`,e.jsxs(s.p,{children:["Source: ",e.jsx(s.code,{children:".claude/skills/wip-token-refactor/references/semantic-classes.md"}),"."]}),`
-`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Skills overview"}),`
-`,e.jsx(i,{options:c,children:a(".claude/skills/wip-token-refactor/references/semantic-classes.md")})]})}function p(n={}){const{wrapper:s}={...o(),...n.components};return s?e.jsx(s,{...n,children:e.jsx(t,{...n})}):t(n)}export{p as default};

@@ -1,5 +1,0 @@
-import{j as e,aR as r,aV as i}from"./iframe-BUYvqojb.js";import{useMDXComponents as s}from"./index-DSifiW6l.js";import{a,s as c}from"./skill-document-9cs9TIWR.js";import"./preload-helper-PPVm8Dsz.js";function o(n){const t={code:"code",p:"p",...s(),...n.components};return e.jsxs(e.Fragment,{children:[e.jsx(r,{title:"Guidance/Skills/Historical/WIP Token Refactor"}),`
-`,e.jsx(t.p,{children:"Historical instructions, retained for context. Use the current Create Token and Systemize Repo skills for canonical DTCG authoring, Base UI and owner-safe Tailwind exports. Historical sources and unowned utility mappings are not the current contract."}),`
-`,e.jsxs(t.p,{children:["Source: ",e.jsx(t.code,{children:".claude/skills/wip-token-refactor/SKILL.md"}),"."]}),`
-`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Skills overview"}),`
-`,e.jsx(i,{options:c,children:a(".claude/skills/wip-token-refactor/SKILL.md")})]})}function m(n={}){const{wrapper:t}={...s(),...n.components};return t?e.jsx(t,{...n,children:e.jsx(o,{...n})}):o(n)}export{m as default};
