@@ -1,0 +1,5 @@
+import{j as e,aR as r,aS as i}from"./iframe-Dl1lDpzy.js";import{useMDXComponents as s}from"./index-ChR2su7Q.js";import{s as c,a}from"./skill-document-BRLDJpkk.js";import"./preload-helper-PPVm8Dsz.js";function o(n){const t={code:"code",p:"p",...s(),...n.components};return e.jsxs(e.Fragment,{children:[e.jsx(r,{title:"Guidance/Skills/Create Component"}),`
+`,e.jsx(t.p,{children:"Complete repository-owned design-system instructions. Current user instructions and applicable repository guidance take precedence. Inclusion here does not claim that this workflow or all its checks have been executed."}),`
+`,e.jsxs(t.p,{children:["Source: ",e.jsx(t.code,{children:"skills/create-component/SKILL.md"}),"."]}),`
+`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Digest Factory skills"}),`
+`,e.jsx(i,{options:a,children:c("skills/create-component/SKILL.md")})]})}function u(n={}){const{wrapper:t}={...s(),...n.components};return t?e.jsx(t,{...n,children:e.jsx(o,{...n})}):o(n)}export{u as default};

@@ -1,5 +1,0 @@
-import{j as e,aR as i,aS as r}from"./iframe-BPqeFqF_.js";import{useMDXComponents as t}from"./index-DDx5msRp.js";import{s as c,a}from"./skill-document-nL2khKsB.js";import"./preload-helper-PPVm8Dsz.js";function o(s){const n={code:"code",p:"p",...t(),...s.components};return e.jsxs(e.Fragment,{children:[e.jsx(i,{title:"Guidance/Skills/References/Consolidation"}),`
-`,e.jsx(n.p,{children:"Complete repository-owned design-system instructions. Current user instructions and applicable repository guidance take precedence. Inclusion here does not claim that this workflow or all its checks have been executed."}),`
-`,e.jsxs(n.p,{children:["Source: ",e.jsx(n.code,{children:"skills/systemize-repo/references/consolidation.md"}),"."]}),`
-`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Digest Factory skills"}),`
-`,e.jsx(r,{options:a,children:c("skills/systemize-repo/references/consolidation.md")})]})}function u(s={}){const{wrapper:n}={...t(),...s.components};return n?e.jsx(n,{...s,children:e.jsx(o,{...s})}):o(s)}export{u as default};

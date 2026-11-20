@@ -1,1 +1,0 @@
-import{r as i,am as s}from"./iframe-BPqeFqF_.js";const e=s["--group-layout-pf-mobile-breakpoint"];function u(){const[r,t]=i.useState(void 0);return i.useEffect(()=>{const n=window.matchMedia(`(max-width: ${e-1}px)`),o=()=>{t(window.innerWidth<e)};return n.addEventListener("change",o),t(window.innerWidth<e),()=>n.removeEventListener("change",o)},[]),!!r}export{u};
