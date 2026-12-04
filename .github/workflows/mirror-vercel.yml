@@ -1,0 +1,108 @@
+name: Mirror published Storybook for Vercel
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: storybook-vercel-mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    if: >-
+      github.repository == 'jimzoitas/proxydigest-storybook' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'push' ||
+       (github.event_name == 'workflow_dispatch' && github.actor == github.repository_owner &&
+        github.triggering_actor == github.repository_owner))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Publish and verify the site tree
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPLOY_KEY: ${{ secrets.STORYBOOK_MIRROR_DEPLOY_KEY }}
+        run: |
+          set -euo pipefail
+          source_url=https://github.com/jimzoitas/proxydigest-storybook.git
+          destination=git@github.com:dimitriszoitas/proxydigest-storybook.git
+          ref=refs/heads/main
+          fail() { echo "::error::$*" >&2; exit 1; }
+          remote_tip() { git ls-remote --exit-code "$1" "$ref" | cut -f1; }
+          public_site() {
+            gh api "repos/$GITHUB_REPOSITORY/git/trees/$1" --jq '.tree[] | select(.path == "site" and .type == "tree") | .sha'
+          }
+          check_source() {
+            local current event_tree latest_tree
+            current=$(remote_tip "$source_url") || fail "Could not read the public Storybook main."
+            if [[ "$current" != "$GITHUB_SHA" ]]; then
+              # Metadata-only pushes have no mirror run of their own.
+              if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+                event_tree=$(public_site "$GITHUB_SHA") || fail "Could not read the event site tree."
+                latest_tree=$(public_site "$current") || fail "Could not read the current site tree."
+                if [[ -n "$event_tree" && "$event_tree" == "$latest_tree" ]]; then return; fi
+              fi
+              echo "Superseded by $current. Run the mirror on current main."
+              [[ "$GITHUB_EVENT_NAME" == push ]] && exit 0
+              exit 1
+            fi
+          }
+          check_source
+          : "${DEPLOY_KEY:?Set the dedicated Storybook mirror deploy key.}"
+          umask 077
+          workspace=$(mktemp -d "$RUNNER_TEMP/storybook-mirror.XXXXXXXX")
+          trap 'rm -rf -- "$workspace"' EXIT
+          printf '%s\n' "$DEPLOY_KEY" > "$workspace/key"
+          unset DEPLOY_KEY
+          echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$workspace/known_hosts"
+          export GIT_SSH_COMMAND="ssh -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile='$workspace/known_hosts' -o GlobalKnownHostsFile=/dev/null -i '$workspace/key'"
+
+          # Read Git objects only. Never check out or execute files from either repository.
+          git clone --quiet --filter=blob:none --no-checkout --single-branch --branch main "$destination" "$workspace/repo"
+          cd "$workspace/repo"
+          base=$(git rev-parse HEAD)
+          git fetch --quiet --no-tags --depth=1 "$source_url" "$GITHUB_SHA"
+          [[ "$(git rev-parse FETCH_HEAD)" == "$GITHUB_SHA" ]] || fail "The public source commit did not match."
+          site=$(git rev-parse --verify "$GITHUB_SHA:site")
+          for file in index.html iframe.html index.json; do
+            entry=$(git ls-tree "$site" -- "$file")
+            [[ "$entry" == "100644 blob "* || "$entry" == "100755 blob "* ]] || fail "Missing regular site/$file."
+          done
+
+          current_site=$(git rev-parse --verify "$base:site" 2>/dev/null || true)
+          release=$base
+          if [[ "$current_site" != "$site" ]]; then
+            previous=$(git log -1 --format=%H --grep='^Storybook-Source: [0-9a-f]\{40\}$' "$base")
+            if [[ -n "$previous" ]]; then
+              [[ "$(git rev-parse "$previous:site")" == "$current_site" ]] || fail "Destination site has independent edits; review before retrying."
+              prior_source=$(git show -s --format='%(trailers:key=Storybook-Source,valueonly)' "$previous")
+              relation=$(gh api "repos/$GITHUB_REPOSITORY/compare/$prior_source...$GITHUB_SHA" --jq .status)
+              [[ "$relation" == ahead ]] || fail "Public source history diverged or moved backwards."
+            fi
+            git read-tree "$base"
+            git rm --cached --quiet --ignore-unmatch -r -- site
+            git read-tree --prefix=site/ "$site"
+            tree=$(git write-tree)
+            release=$(git -c 'user.name=github-actions[bot]' -c 'user.email=41898282+github-actions[bot]@users.noreply.github.com' \
+              commit-tree "$tree" -p "$base" -m 'Update generated Storybook' -m "Storybook-Source: $GITHUB_SHA")
+          fi
+
+          check_source
+          [[ "$(remote_tip origin)" == "$base" ]] || fail "Destination main advanced. Retry on its current tip."
+          if [[ "$release" != "$base" ]]; then
+            git -c push.followTags=false push origin "$release:$ref"
+          else
+            # Verify receive-pack access even when there is no new site to publish.
+            git -c push.followTags=false push --dry-run origin "$release:$ref"
+          fi
+          [[ "$(remote_tip origin)" == "$release" && "$(git rev-parse "$release:site")" == "$site" ]] || fail "Destination did not confirm the requested site tree."
+          check_source
+          echo "Verified site tree \`$site\` from [$GITHUB_SHA](https://github.com/$GITHUB_REPOSITORY/commit/$GITHUB_SHA) at [dimitriszoitas/$release](https://github.com/dimitriszoitas/proxydigest-storybook/commit/$release)." >> "$GITHUB_STEP_SUMMARY"
