@@ -1,0 +1,1 @@
+const s="1",_=4,E=2,I=4,C=1,N="Volume",L=/^\s*(?:[+\-−–—~<>≤≥±↑↓]?\s*\d[\d.,\s]*(?:%|[a-zµ°]{1,4}(?:\/[a-z]{1,3})?)?|[—–-]?)\s*$/i,T=80;export{E as C,_ as I,T as L,C as M,L as N,s as P,I as S,N as V};

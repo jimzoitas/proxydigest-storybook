@@ -1,0 +1,1 @@
+@layer pf-pages{.pf-separator-story-frame{display:flex;gap:var(--group-layout-spacing-regular);height:var(--group-layout-size-extra-large)}.pf-separator-story-frame[data-orientation=horizontal]{flex-direction:column;height:auto}}

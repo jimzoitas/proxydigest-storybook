@@ -1,0 +1,1 @@
+@layer pf-overrides{.pf-story-underline-tabs-tab-content{border-radius:.25rem;border-width:var(--group-layout-size-hairline);padding:var(--group-layout-spacing-comfortable)}.pf-story-underline-tabs-count{margin-left:var(--group-layout-spacing-tight);font-size:var(--group-typography-font-size-tiny);line-height:var(--group-layout-line-height-fixed-small)}}

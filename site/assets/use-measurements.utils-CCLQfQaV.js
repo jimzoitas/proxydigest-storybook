@@ -1,0 +1,1 @@
+import{V as a,M as n}from"./constants-_pE4wszD.js";const o=t=>t.category?.name===a,r=t=>t.categoryId===n||o(t),d=(t,i)=>i?t:t.filter(r),c=t=>new Set(t.filter(o).map(i=>String(i.id))),l=t=>{const i=t.flatMap(s=>s.options).find(s=>s.descr==="g");return i?String(i.id):void 0};export{l as a,c as d,d as f,o as i};

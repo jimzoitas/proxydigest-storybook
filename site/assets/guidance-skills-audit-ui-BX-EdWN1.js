@@ -1,5 +1,0 @@
-import{j as e,aR as i,aS as r}from"./iframe-Dl1lDpzy.js";import{useMDXComponents as o}from"./index-ChR2su7Q.js";import{s as c,a}from"./skill-document-BRLDJpkk.js";import"./preload-helper-PPVm8Dsz.js";function n(t){const s={code:"code",p:"p",...o(),...t.components};return e.jsxs(e.Fragment,{children:[e.jsx(i,{title:"Guidance/Skills/Audit UI"}),`
-`,e.jsx(s.p,{children:"Complete repository-owned design-system instructions. Current user instructions and applicable repository guidance take precedence. Inclusion here does not claim that this workflow or all its checks have been executed."}),`
-`,e.jsxs(s.p,{children:["Source: ",e.jsx(s.code,{children:"skills/audit-ui/SKILL.md"}),"."]}),`
-`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Digest Factory skills"}),`
-`,e.jsx(r,{options:a,children:c("skills/audit-ui/SKILL.md")})]})}function m(t={}){const{wrapper:s}={...o(),...t.components};return s?e.jsx(s,{...t,children:e.jsx(n,{...t})}):n(t)}export{m as default};
