@@ -1,5 +1,0 @@
-import{j as e}from"./iframe-CQoO2a-g.js";import{useMDXComponents as s}from"./index-CKImSocw.js";import{M as r,a as i}from"./blocks-DLKk8g93.js";import{s as c,a}from"./skill-document-CzFWghTI.js";import"./preload-helper-PPVm8Dsz.js";import"./index-BFN_uSen.js";import"./index-BCh4S4-4.js";import"./index-BDghPeGi.js";function n(t){const o={code:"code",p:"p",...s(),...t.components};return e.jsxs(e.Fragment,{children:[e.jsx(r,{title:"Guidance/Agent Guidance"}),`
-`,e.jsx(o.p,{children:"Complete repository-owned design-system instructions. Current user instructions and applicable repository guidance take precedence. Inclusion here does not claim that this workflow or all its checks have been executed."}),`
-`,e.jsxs(o.p,{children:["Source: ",e.jsx(o.code,{children:"docs/digest-factory/README.md"}),"."]}),`
-`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Digest Factory skills"}),`
-`,e.jsx(i,{options:a,children:c("docs/digest-factory/README.md")})]})}function j(t={}){const{wrapper:o}={...s(),...t.components};return o?e.jsx(o,{...t,children:e.jsx(n,{...t})}):n(t)}export{j as default};
