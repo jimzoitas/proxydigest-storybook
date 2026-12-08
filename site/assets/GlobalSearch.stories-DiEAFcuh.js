@@ -1,0 +1,206 @@
+import{j as a,h as T,H as R,r as A}from"./iframe-BWEHvRMn.js";/* empty css                      */import{B as G}from"./button-bBLqCpbq.js";import{u as W,a as q,b as K,t as $}from"./store-DBKNKT-P.js";import{F as C}from"./apiUrl-CND01Ggy.js";import{S as J,a as z,G as O}from"./GlobalSearchModal-11bpAHm7.js";import k from"./GlobalNavigationModal-D_A2DHwo.js";import{u as Y}from"./chunk-WWGJGFF6-S_8S5426.js";import{d as Q}from"./delay-DEMmd9Y1.js";import"./preload-helper-PPVm8Dsz.js";import"./index-B8k91cqS.js";import"./clsx-B-dksMZM.js";import"./slot-Cwwm5NYS.js";import"./useRender-DNg5l4o5.js";import"./useRenderElement-CH1figYU.js";import"./Indicator-YGKnwXpk.js";import"./cn-a2cGjBH1.js";import"./Button-DaaguxkE.js";import"./useButton-CvQJ3rst.js";import"./floating-ui.utils.dom-D5l3PkOu.js";import"./useIsoLayoutEffect-CJ396Y24.js";import"./formatErrorMessage-ChoxhDD1.js";import"./loader-circle-CdIJvhjd.js";import"./createLucideIcon-CsZ8LYFG.js";import"./index-BQtWxsvZ.js";import"./helpers-DFDtRbRf.js";import"./constants-_pE4wszD.js";import"./format-D17hqlaK.js";import"./enums-B7GzjxT9.js";import"./schemas-C5jySIcZ.js";import"./scale-DSEx7fa2.js";import"./flask-conical-DSHlsedm.js";import"./square-pen-BHjinUdv.js";import"./index-pzXX4W9g.js";import"./index-K6pownrw.js";import"./index-CGv1dWdK.js";import"./resolved-token-value-FJX-5wiF.js";import"./nutritionInfo.constants-BXH8ZiiK.js";import"./composed-surface-UWACCCyw.js";import"./dialog-DKLMoKoV.js";/* empty css                            *//* empty css                 */import"./overlay-dialog-B7omzMAW.js";import"./overlay-events-BXVHk2XF.js";import"./as-child-button-DbJtFmfL.js";import"./AlertDialogTrigger-CiNqfUsR.js";import"./DialogTrigger-Cs3xkB99.js";import"./useOpenInteractionType-CFn0DzvD.js";import"./addEventListener-C7Nm7Zds.js";import"./owner-CvMgaIeV.js";import"./useTimeout-BV-kTsk2.js";import"./useOnMount-BlNlAGPn.js";import"./useAnimationFrame-D5Dy8Bfw.js";import"./composite-T_9edw3G.js";import"./constants-BV1HYWpt.js";import"./ReactStore-jukd4yAi.js";import"./reason-parts-Bq4WW8h3.js";import"./visuallyHidden-BsIGJQ4u.js";import"./index-CeUJD32A.js";import"./with-selector-BYls5AuS.js";import"./useValueAsRef-D9QNQooP.js";import"./element-BwB3TpQJ.js";import"./FloatingRootStore-hHzgE4dP.js";import"./useOpenChangeComplete-uiw7drtD.js";import"./useTransitionStatus-Bo4Ut-04.js";import"./useValueChanged-BOsXsbUw.js";import"./store-yj3R2quq.js";import"./useBaseUiId-Bqnpak8l.js";import"./composite-DrRmP47D.js";import"./inertValue-he1UHufa.js";import"./usePopupHandleStore-CkAmfrP8.js";import"./DialogRoot-CH3fCTx8.js";import"./x-DDbKbVYC.js";import"./popover-D6x9SPWy.js";import"./overlay-anchored-CDl-VXMG.js";import"./numeric-defaults-BpAJhb5R.js";import"./TooltipProvider-TlgEAYWq.js";import"./safePolygon-D7suSNws.js";import"./useFocus-cbfmnEbj.js";import"./FloatingPortalLite-C6UXPA20.js";import"./usePositioner-agdiNotM.js";import"./DirectionContext-DK6DKkOq.js";import"./PopoverPopup-uqY0P6c_.js";import"./useTriggerFocusGuards-B4jbzdEd.js";import"./useTriggerSwitchTransition-D77eYa0l.js";import"./useAnchoredPopupScrollLock-bqPp27cn.js";import"./ToolbarRootContext-n1bpeDO-.js";import"./PreviewCardPopup-Bo1bdijK.js";import"./use-group-length-VP1kHl5j.js";import"./trigger-adapters-BK2-YE8i.js";import"./input-adapters-B7jDjgrl.js";import"./select-CeV6b7Il.js";import"./multi-search-select-DBjzFo_Z.js";import"./field-presentation-ChQzO44a.js";/* empty css                    */import"./command-parts-C_0yZiCi.js";import"./Input-DNPuO3nw.js";import"./useLabelableId-C6tmYpWB.js";import"./search-Bbf3kOWu.js";import"./ProxyLoader-DQh17-7K.js";import"./useTranslation-DgcFxiwA.js";import"./Typography-Dbh-IFbp.js";import"./tooltip-DrVke-RP.js";import"./chevron-down-Cwgx_jRD.js";import"./check-CFX2Idiv.js";import"./DirectionProvider-Br7ZjuAZ.js";import"./chevron-up-DyXUv3Y7.js";import"./SelectSeparator-CtL_Uvp6.js";import"./ListboxSeparator-DfSCsrWo.js";import"./resolveAriaLabelledBy-B8PWyL6j.js";import"./isElementDisabled-CwHw_lZC.js";import"./useControlled-RxGKcGVO.js";import"./getPseudoElementBounds-BkQEM07r.js";import"./serializeValue-B8e3iXO-.js";import"./useTypeahead-B_ewWL3V.js";import"./CompositeList-BrpPSc00.js";import"./useCompositeListItem-Clx2CpeE.js";import"./clamp-DyuOe9kr.js";import"./CSPContext-CmjAQZGA.js";import"./input-C7AYb_KF.js";import"./index.es-CN03821g.js";import"./use-paginated-api-CZj-2k2R.js";import"./request-BfckO_2h.js";import"./trackPosthogEvent-i0ACbq9z.js";import"./jsonApiHandler-CGiFpAMq.js";import"./index.module-syahAbsm.js";import"./skeleton-B2wfdcbV.js";import"./toggle-group-CSlFdV8J.js";import"./Toggle-BenxePWp.js";import"./CompositeItem-BgYY1MoI.js";import"./useCompositeItem-ABAoe3hn.js";import"./roving-focus-0SK5-Aqb.js";import"./ToggleGroup-CuhXhWkl.js";import"./CompositeRoot-DiUKEtXm.js";import"./slider-C1BvpF68.js";import"./SliderIndicator-DQdh_z0K.js";import"./valueToPercent-BBYIR6De.js";import"./stringifyLocale-BMPUsiav.js";import"./file-text-MbnMOj1x.js";import"./cooking-pot-CPJJ_c_h.js";import"./ingredientExternalId-BKbpOhI9.js";import"./badge-BzCmJRUB.js";import"./file-spreadsheet-BdWmWDRx.js";import"./SearchByConfig-Bx2LU5HN.js";import"./search-combobox-wrapper-Bz2nOnue.js";import"./search-combobox-base-CQRMMgG7.js";import"./tooltip-core-Bavu-MV2.js";import"./chevrons-up-down-O3-Ib24X.js";import"./search-combobox-server-D0OHOVLz.js";import"./plus-CglremDK.js";import"./composed-typography-D8Fcc3-x.js";import"./useStartRecipeCreation-D0ltbL32.js";import"./FormulaFormContext-DIb1UKrY.js";import"./use-app-mode-DrAov8eO.js";import"./use-permissions-C4brZS-H.js";import"./circle-plus-xER-llYp.js";import"./arrow-up-right-C7-04AL_.js";import"./isObject-DVTTJpIa.js";const{expect:n,fn:H,userEvent:i,waitFor:L,within:r}=__STORYBOOK_MODULE_TEST__,X=T.get(C,()=>R.json({data:[{type:"formula",id:"901",attributes:{name:"Oat demo recipe",externalSystemId:"OAT-01"}}]}));function B({surface:e,source:t,empty:s,pinned:S,createAction:F,onSelect:P,onCreate:I}){const[N,E]=A.useState(!1),[D,V]=A.useState("No selection"),M=W(),{showNavigationModal:U}=q(K),_=Y();return a.jsxs(a.Fragment,{children:[a.jsx(G,{onClick:()=>e==="navigation"?M($()):E(!0),children:"Open search"}),a.jsx("output",{"aria-label":"Search selection",children:D}),a.jsx("output",{"aria-label":"Current route",children:_.pathname}),a.jsx("output",{"aria-label":"Search open",children:String(e==="navigation"?U:N)}),e==="navigation"?a.jsx(k,{}):a.jsx(O,{open:N,onOpenChange:E,visibleTabs:t==="recipes"?["formula"]:[],defaultSearchBy:t==="recipes"?"formula":"region",dynamicTabsWithValues:t==="dynamic"?[{name:"region",label:"Regions",values:s?[]:[{value:"eu",label:"Europe"},{value:"us",label:"United States"}]}]:void 0,onSelect:j=>{P(j),V(JSON.stringify(j)),E(!1)},pinnedItem:S&&t==="recipes"?{view:"formula",item:{id:"901",name:"Oat demo recipe"}}:void 0,createAction:F?{tabValue:t==="recipes"?"formula":"region",onClick:I}:void 0,searchPlaceholder:"Find a resource"})]})}const za={title:"Patterns/Global Search",component:B,subcomponents:{GlobalSearchModal:O,GlobalNavigationModal:k,SearchByTabs:z,SearchListItem:J},tags:["autodocs"],args:{surface:"selection",source:"dynamic",empty:!1,pinned:!1,createAction:!1,onSelect:H(),onCreate:H()},argTypes:{surface:{control:"inline-radio",options:["selection","navigation"]},source:{control:"inline-radio",options:["dynamic","recipes"]},onSelect:{control:!1},onCreate:{control:!1}},parameters:{msw:{handlers:[X]},docs:{description:{component:`The actual application search surfaces share dialog, named search field and real paginated-search hook. Selection search accepts controlled open/onOpenChange, visibleTabs/defaultSearchBy, optional dynamic ContextOption groups, and calls onSelect with the unchanged selected record; this fixture chooses to close after selection. Dynamic values are filtered locally, API records use the existing debounced JSON:API filters. Additional filters/extras, per-tab dynamic filters, processStep, ingredientAnyCost, pinnedItem, filterItem and renderItemDecoration remain host-owned contracts. A pinned item is deduplicated and hidden when it no longer matches. createAction retains its authored New Note label.
+
+Navigation search is a separate global Redux/route integration: search is debounced 400ms, selecting a recipe navigates to /recipes/:id then closes; creation actions keep permission gates. Closing resets its search. Existing results/action rows are now native keyboard buttons, retaining original handlers and styling. A failed request is distinguished from an empty successful search. This example uses finite local search responses and the real router/reducers; it does not create, persist or authorize records. No production auth is bypassed. Escape and outside dismissal remain owned by the shared Dialog compatibility API backed by Base UI.`}}},render:e=>a.jsx(B,{...e},`${e.surface}-${e.source}-${e.empty}`)},o=async e=>{const t=r(e);return await i.click(t.getByRole("button",{name:"Open search"})),r(e.ownerDocument.body)},p={},l={play:async({canvasElement:e,args:t})=>{(await(await o(e)).findByRole("button",{name:"Europe"})).focus(),await i.keyboard("{Enter}"),await n(t.onSelect).toHaveBeenCalledWith(n.objectContaining({id:"eu",name:"Europe",type:"region"})),await n(r(e).getByLabelText("Search open")).toHaveTextContent("false")}},m={args:{source:"recipes"},play:async({canvasElement:e})=>{const t=await o(e);await n(await t.findByRole("button",{name:/Oat demo recipe/})).toBeVisible()}},d={args:{source:"recipes",pinned:!0},play:async({canvasElement:e})=>{const t=await o(e);await t.findByRole("button",{name:/Oat demo recipe/}),await n(t.getAllByRole("button",{name:/Oat demo recipe/})).toHaveLength(1)}},u={args:{empty:!0},play:async({canvasElement:e})=>{const t=await o(e);await n(await t.findByText("No items found.")).toBeVisible()}},y={args:{source:"recipes"},parameters:{msw:{handlers:[T.get(C,async()=>(await Q("infinite"),R.json({data:[]})))]}},play:async({canvasElement:e})=>{await o(e)}},g={args:{source:"recipes"},parameters:{msw:{handlers:[T.get(C,()=>R.json({errors:[{status:"503",detail:"Local search unavailable"}]},{status:503}))]}},play:async({canvasElement:e})=>{const t=await o(e);await n(await t.findByRole("alert")).toHaveTextContent("Could not load search results")}},h={args:{createAction:!0},play:async({canvasElement:e,args:t})=>{const s=await o(e);await i.click(s.getByRole("button",{name:"New Note"})),await n(t.onCreate).toHaveBeenCalledTimes(1)}},w={args:{surface:"navigation"},play:async({canvasElement:e})=>{const t=await o(e),s=t.getByRole("textbox");await i.type(s,"Oat"),(await t.findByRole("button",{name:/Oat demo recipe/})).focus(),await i.keyboard("{Enter}"),await n(r(e).getByLabelText("Current route")).toHaveTextContent("/recipes/901"),await n(r(e).getByLabelText("Search open")).toHaveTextContent("false")}},b={args:{surface:"navigation"},parameters:{store:{preloadedState:{members:{userTenantPermissions:[]}}}},play:async({canvasElement:e})=>{const t=await o(e);await n(t.queryByRole("button",{name:/New recipe|New project/i})).not.toBeInTheDocument()}},v={play:async({canvasElement:e})=>{await o(e),await i.keyboard("{Escape}"),await n(r(e).getByLabelText("Search open")).toHaveTextContent("false"),await L(()=>n(r(e).getByRole("button",{name:"Open search"})).toHaveFocus())}},f={args:{surface:"navigation"},play:async({canvasElement:e})=>{await o(e),await i.keyboard("{Escape}"),await L(()=>n(r(e).getByRole("button",{name:"Open search"})).toHaveFocus())}},x={render:e=>a.jsxs("div",{className:"pf-story-stack",children:[a.jsxs("ol",{children:[a.jsx("li",{children:"Named dialog and persistent search-field label."}),a.jsx("li",{children:"Supported source tabs and optional host filters."}),a.jsx("li",{children:"Keyboard-selectable result rows, optional pinned row and decoration."}),a.jsx("li",{children:"Host-specific selection callback or global route/permission actions."})]}),a.jsx(B,{...e})]})},c={render:e=>a.jsx(O,{open:!0,onOpenChange:()=>{},visibleTabs:[],defaultSearchBy:"region",dynamicTabsWithValues:[{name:"region",label:"Regions",values:[{value:"eu",label:"Europe"},{value:"us",label:"United States"}]}],searchPlaceholder:"Find a resource",onSelect:e.onSelect,createAction:{tabValue:"region",onClick:e.onCreate}})};p.parameters={...p.parameters,docs:{...p.parameters?.docs,source:{originalSource:"{}",...p.parameters?.docs?.source}}};l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`{
+  play: async ({
+    canvasElement,
+    args
+  }) => {
+    const c = await open(canvasElement);
+    const option = await c.findByRole("button", {
+      name: "Europe"
+    });
+    option.focus();
+    await userEvent.keyboard("{Enter}");
+    await expect(args.onSelect).toHaveBeenCalledWith(expect.objectContaining({
+      id: "eu",
+      name: "Europe",
+      type: "region"
+    }));
+    await expect(within(canvasElement).getByLabelText("Search open")).toHaveTextContent("false");
+  }
+}`,...l.parameters?.docs?.source}}};m.parameters={...m.parameters,docs:{...m.parameters?.docs,source:{originalSource:`{
+  args: {
+    source: "recipes"
+  },
+  play: async ({
+    canvasElement
+  }) => {
+    const c = await open(canvasElement);
+    await expect(await c.findByRole("button", {
+      name: /Oat demo recipe/
+    })).toBeVisible();
+  }
+}`,...m.parameters?.docs?.source}}};d.parameters={...d.parameters,docs:{...d.parameters?.docs,source:{originalSource:`{
+  args: {
+    source: "recipes",
+    pinned: true
+  },
+  play: async ({
+    canvasElement
+  }) => {
+    const c = await open(canvasElement);
+    await c.findByRole("button", {
+      name: /Oat demo recipe/
+    });
+    await expect(c.getAllByRole("button", {
+      name: /Oat demo recipe/
+    })).toHaveLength(1);
+  }
+}`,...d.parameters?.docs?.source}}};u.parameters={...u.parameters,docs:{...u.parameters?.docs,source:{originalSource:`{
+  args: {
+    empty: true
+  },
+  play: async ({
+    canvasElement
+  }) => {
+    const c = await open(canvasElement);
+    await expect(await c.findByText("No items found.")).toBeVisible();
+  }
+}`,...u.parameters?.docs?.source}}};y.parameters={...y.parameters,docs:{...y.parameters?.docs,source:{originalSource:`{
+  args: {
+    source: "recipes"
+  },
+  parameters: {
+    msw: {
+      handlers: [http.get(FORMULAS, async () => {
+        await delay("infinite");
+        return HttpResponse.json({
+          data: []
+        });
+      })]
+    }
+  },
+  play: async ({
+    canvasElement
+  }) => {
+    await open(canvasElement);
+  }
+}`,...y.parameters?.docs?.source}}};g.parameters={...g.parameters,docs:{...g.parameters?.docs,source:{originalSource:`{
+  args: {
+    source: "recipes"
+  },
+  parameters: {
+    msw: {
+      handlers: [http.get(FORMULAS, () => HttpResponse.json({
+        errors: [{
+          status: "503",
+          detail: "Local search unavailable"
+        }]
+      }, {
+        status: 503
+      }))]
+    }
+  },
+  play: async ({
+    canvasElement
+  }) => {
+    const c = await open(canvasElement);
+    await expect(await c.findByRole("alert")).toHaveTextContent("Could not load search results");
+  }
+}`,...g.parameters?.docs?.source}}};h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`{
+  args: {
+    createAction: true
+  },
+  play: async ({
+    canvasElement,
+    args
+  }) => {
+    const c = await open(canvasElement);
+    await userEvent.click(c.getByRole("button", {
+      name: "New Note"
+    }));
+    await expect(args.onCreate).toHaveBeenCalledTimes(1);
+  }
+}`,...h.parameters?.docs?.source}}};w.parameters={...w.parameters,docs:{...w.parameters?.docs,source:{originalSource:`{
+  args: {
+    surface: "navigation"
+  },
+  play: async ({
+    canvasElement
+  }) => {
+    const c = await open(canvasElement);
+    const field = c.getByRole("textbox");
+    await userEvent.type(field, "Oat");
+    const row = await c.findByRole("button", {
+      name: /Oat demo recipe/
+    });
+    row.focus();
+    await userEvent.keyboard("{Enter}");
+    await expect(within(canvasElement).getByLabelText("Current route")).toHaveTextContent("/recipes/901");
+    await expect(within(canvasElement).getByLabelText("Search open")).toHaveTextContent("false");
+  }
+}`,...w.parameters?.docs?.source}}};b.parameters={...b.parameters,docs:{...b.parameters?.docs,source:{originalSource:`{
+  args: {
+    surface: "navigation"
+  },
+  parameters: {
+    store: {
+      preloadedState: {
+        members: {
+          userTenantPermissions: []
+        }
+      }
+    }
+  },
+  play: async ({
+    canvasElement
+  }) => {
+    const c = await open(canvasElement);
+    await expect(c.queryByRole("button", {
+      name: /New recipe|New project/i
+    })).not.toBeInTheDocument();
+  }
+}`,...b.parameters?.docs?.source}}};v.parameters={...v.parameters,docs:{...v.parameters?.docs,source:{originalSource:`{
+  play: async ({
+    canvasElement
+  }) => {
+    await open(canvasElement);
+    await userEvent.keyboard("{Escape}");
+    await expect(within(canvasElement).getByLabelText("Search open")).toHaveTextContent("false");
+    await waitFor(() => expect(within(canvasElement).getByRole("button", {
+      name: "Open search"
+    })).toHaveFocus());
+  }
+}`,...v.parameters?.docs?.source}}};f.parameters={...f.parameters,docs:{...f.parameters?.docs,source:{originalSource:`{
+  args: {
+    surface: "navigation"
+  },
+  play: async ({
+    canvasElement
+  }) => {
+    await open(canvasElement);
+    await userEvent.keyboard("{Escape}");
+    await waitFor(() => expect(within(canvasElement).getByRole("button", {
+      name: "Open search"
+    })).toHaveFocus());
+  }
+}`,...f.parameters?.docs?.source}}};x.parameters={...x.parameters,docs:{...x.parameters?.docs,source:{originalSource:`{
+  render: args => <div className="pf-story-stack">
+      <ol>
+        <li>Named dialog and persistent search-field label.</li>
+        <li>Supported source tabs and optional host filters.</li>
+        <li>
+          Keyboard-selectable result rows, optional pinned row and decoration.
+        </li>
+        <li>
+          Host-specific selection callback or global route/permission actions.
+        </li>
+      </ol>
+      <GlobalSearchExample {...args} />
+    </div>
+}`,...x.parameters?.docs?.source}}};c.parameters={...c.parameters,docs:{...c.parameters?.docs,source:{originalSource:`{
+  render: args => <GlobalSearchModal open onOpenChange={() => undefined} visibleTabs={[]} defaultSearchBy="region" dynamicTabsWithValues={[{
+    name: "region",
+    label: "Regions",
+    values: [{
+      value: "eu",
+      label: "Europe"
+    }, {
+      value: "us",
+      label: "United States"
+    }]
+  }]} searchPlaceholder="Find a resource" onSelect={args.onSelect} createAction={{
+    tabValue: "region",
+    onClick: args.onCreate
+  }} />
+}`,...c.parameters?.docs?.source},description:{story:"The actual selection surface, already open so documentation can show its parts.",...c.parameters?.docs?.description}}};const Ya=["Playground","SelectDynamic","RecipeResults","Pinned","Empty","Loading","Error","CreateNote","Navigation","ReadOnlyNavigation","Escape","NavigationEscape","Anatomy","AnatomyOpen"];export{x as Anatomy,c as AnatomyOpen,h as CreateNote,u as Empty,g as Error,v as Escape,y as Loading,w as Navigation,f as NavigationEscape,d as Pinned,p as Playground,b as ReadOnlyNavigation,m as RecipeResults,l as SelectDynamic,Ya as __namedExportsOrder,za as default};
