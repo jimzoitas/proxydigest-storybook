@@ -1,1 +1,0 @@
-@layer pf-components{.pf-toggle-group{display:flex;align-items:center;justify-content:center;gap:var(--group-control-space-tight)}.pf-toggle-group[data-orientation=vertical]{flex-direction:column}}
