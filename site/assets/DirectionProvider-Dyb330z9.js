@@ -1,0 +1,1 @@
+import{r as e,j as i}from"./iframe-PRbeaco5.js";import{D as n}from"./DirectionContext-CvArcpet.js";const x=function(r){const{direction:t="ltr"}=r,o=e.useMemo(()=>({direction:t}),[t]);return i.jsx(n.Provider,{value:o,children:r.children})};export{x as D};
