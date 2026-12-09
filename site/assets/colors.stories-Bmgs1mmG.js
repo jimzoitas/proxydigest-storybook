@@ -1,0 +1,65 @@
+import{j as v}from"./iframe-B7IXMWwg.js";import{a as x,c as g}from"./token-data-CATqHkRj.js";import{p as B}from"./documentation-mode-B2LbLYl_.js";import{F as w}from"./foundation-pages-CV0lpQBW.js";import"./preload-helper-PPVm8Dsz.js";import"./icons-DZiZsD8w.js";import"./numeric-defaults-CmUSL4q5.js";import"./cn-a2cGjBH1.js";import"./clsx-B-dksMZM.js";import"./proxyLogo-CzHoIAWe.js";import"./proxyfoodlogo-DKMDZiPG.js";import"./createLucideIcon-BasYUFmS.js";import"./x-BrTvOrfR.js";import"./wrench-A80FQeTF.js";import"./user-star-n0YNb6aL.js";import"./users-BpUAljbm.js";import"./user-plus-BRKOwX2b.js";import"./upload-BlyS9Ge6.js";import"./undo-Dus6eEt9.js";import"./triangle-alert-D8-aVt6Z.js";import"./trash-2-ByXWrjF8.js";import"./trash-FIC1z2aq.js";import"./thumbs-up-BK1gRvf5.js";import"./thermometer-C3ZkBotz.js";import"./target-DWWwG2Fo.js";import"./tag-cC5iV4zc.js";import"./table-B9S67X5Y.js";import"./sticky-note-BOhoIyub.js";import"./star-BZAmSMhC.js";import"./square-plus-Du8MWhoU.js";import"./square-pen-DWXq0yBM.js";import"./square-arrow-out-up-right-DLHLmjZf.js";import"./square-B8peN1H_.js";import"./sparkles-CXnkY0f2.js";import"./sparkle-DPAQu24u.js";import"./sliders-horizontal-CqTRj2DT.js";import"./shield-check-Cz4s7fLE.js";import"./shield-alert-DRMGQDHe.js";import"./shield-DXMcoFBd.js";import"./share-2-DYs1W0y8.js";import"./settings-2-CzC6XTM6.js";import"./settings-CaCuCIvn.js";import"./search-x-BpvgWqlN.js";import"./search-CShjsMF-.js";import"./scale-BJTrp1g8.js";import"./save-CO896Ctj.js";import"./rotate-cw-XrBX1uq9.js";import"./rotate-ccw-UgL3imLy.js";import"./refresh-cw-BqG5SvpD.js";import"./quote-a9OryOox.js";import"./presentation-C8GFxc8U.js";import"./plus-BfZlfYly.js";import"./pin-off-CyPTNKJX.js";import"./pencil-off-C6IHLPGk.js";import"./pencil-COjZxKd7.js";import"./panel-right-DPJL_hud.js";import"./panel-left-open-D4qC-AHV.js";import"./panel-left-close-DhFMZ6mh.js";import"./panel-left-BpnDyPLv.js";import"./package-x-ChkyYkNK.js";import"./package-C1mgyNGJ.js";import"./notebook-pen-BOL7LAek.js";import"./network-DOXVpdFw.js";import"./minus-DYLrb7rr.js";import"./message-square-BliEc5dA.js";import"./message-circle-plus-C7piZo_g.js";import"./maximize-2-D4GX_LQO.js";import"./lock-keyhole-CDn_lrxI.js";import"./lock-DY_tifqv.js";import"./loader-circle-WCiwWXO5.js";import"./loader-zZYB-2zx.js";import"./list-chevrons-up-down-CVoPp87i.js";import"./list-DQIxn3kr.js";import"./link-2-off-BbAHYZpP.js";import"./link-2-D4vd2sWE.js";import"./link-KUqYDPNd.js";import"./lightbulb-DWe7TBcx.js";import"./leaf-DDpRvdSJ.js";import"./layout-grid-D20uQnL-.js";import"./layers-vhQuzacP.js";import"./info-qkv7szDz.js";import"./image-BLRAh1Ip.js";import"./hexagon-GnQzvlza.js";import"./grip-vertical-C1tvt4TI.js";import"./globe-CN2fIuMV.js";import"./git-merge-BUelx67A.js";import"./git-branch-UgkB01qk.js";import"./funnel-plus-DtllrUI1.js";import"./folder-CnYQ7jui.js";import"./flask-conical-Cc-LIytt.js";import"./file-text-DYnIH2Ef.js";import"./file-spreadsheet-BJvdosqx.js";import"./file-CIqJviZ-.js";import"./factory-DrXzpHNo.js";import"./eye-off-C4N8Qa_V.js";import"./eye-C7-UYqNR.js";import"./external-link-CkNPOLve.js";import"./ellipsis-CEBnSJCr.js";import"./download-DB2Rjvwi.js";import"./dot-2iWApFsm.js";import"./database-BwqaukbI.js";import"./corner-down-right-BKyShXVt.js";import"./copy-BDOc0LXh.js";import"./cooking-pot-D6ZuljsI.js";import"./columns-3-C4_YI1Lj.js";import"./clipboard-list-BnkAe05b.js";import"./circle-x-B6oPdqpX.js";import"./circle-stop-C_zFJ28_.js";import"./circle-question-mark-KvgPTcTR.js";import"./circle-plus-D74qTzFx.js";import"./circle-check-big-CiPHUa7G.js";import"./circle-check-N_0RqTr3.js";import"./circle-alert-Ck7M1qN3.js";import"./circle-1N0kKWMQ.js";import"./chevron-up-56Egx9Jr.js";import"./chevrons-up-down-Ch8Ikadg.js";import"./chevrons-right-C4TXhsQT.js";import"./chevron-right-BORiE7ak.js";import"./chevron-left-B9Fsmn-v.js";import"./chevron-down-BpU-ijxo.js";import"./chef-hat-BAfuQIBG.js";import"./check-check-CwtrFSQB.js";import"./check-qw--Dt8h.js";import"./chart-column-B4r1pEDe.js";import"./calendar-days-B1dDcaNQ.js";import"./calendar-C_cP0qoS.js";import"./building-2-C3Z9P8K1.js";import"./building-BDt3P_qk.js";import"./box-Bax-0buw.js";import"./book-open-Ci2C57Em.js";import"./book-CudoypWr.js";import"./bold-BK_6E3Xn.js";import"./ban-Cu_HhHS0.js";import"./at-sign-DDE9Ftq5.js";import"./arrow-up-right-kDwOZB9Y.js";import"./arrow-up-down-qfW2C9i6.js";import"./arrow-up-CdHMab7o.js";import"./arrow-right-CnCls-9f.js";import"./arrow-down-right-BQcrYbkv.js";import"./arrow-down-R_n7RBKD.js";import"./token-explorer-DqLGE7W1.js";import"./token-specimen-CMnrl14c.js";import"./documentation-select-Cp_GPjAK.js";import"./select-CAR1kglq.js";import"./index-Bq5H0S8f.js";import"./index-CMbNDnbA.js";import"./as-child-button-BMnh2rLI.js";import"./overlay-events-nx_zyjr6.js";import"./multi-search-select-YlzAjspm.js";import"./field-presentation-CRR2ti7i.js";/* empty css                    */import"./command-parts-Cky1hlLY.js";import"./slot-CCPaPu1y.js";import"./useRender-CO_zsSq4.js";import"./useRenderElement-CqUEyVHp.js";import"./Input-94NlDD3c.js";import"./useIsoLayoutEffect-Dz4mrs7I.js";import"./useTimeout-mrhg2LMr.js";import"./useOnMount-B6H1YElu.js";import"./useLabelableId-hx31X1sR.js";import"./formatErrorMessage-ChoxhDD1.js";import"./useBaseUiId-CZXOX6yR.js";import"./reason-parts-DfEDQ4pH.js";import"./useValueChanged-DgNTcbeq.js";import"./popover-CUZC0-Bd.js";/* empty css                 */import"./overlay-anchored-Dmvq4kHd.js";import"./TooltipProvider-BYF_FbCe.js";import"./ReactStore-BeAJZISV.js";import"./floating-ui.utils.dom-D5l3PkOu.js";import"./addEventListener-C7Nm7Zds.js";import"./visuallyHidden-BsIGJQ4u.js";import"./composite-T_9edw3G.js";import"./constants-BV1HYWpt.js";import"./owner-CvMgaIeV.js";import"./index-DDv5TfVw.js";import"./with-selector-CTXqf21p.js";import"./FloatingRootStore-tfsrM9_y.js";import"./useOpenChangeComplete-BA6poHOd.js";import"./useAnimationFrame-A0KrBL7n.js";import"./element-BwB3TpQJ.js";import"./useTransitionStatus-CCn15hfg.js";import"./store-B98-6tlw.js";import"./useValueAsRef-CWQE_d3t.js";import"./safePolygon-ClMAk9t7.js";import"./useFocus-B4Uiz2DC.js";import"./usePopupHandleStore-CQCOiGMH.js";import"./FloatingPortalLite-B8bQKbM0.js";import"./usePositioner-B147A8Ii.js";import"./DirectionContext-Dc4Jy2Ff.js";/* empty css                            */import"./PopoverPopup-BXPt0MpT.js";import"./useButton-BjxGNfbt.js";import"./useTriggerFocusGuards-CQGYni5L.js";import"./useOpenInteractionType-BsRzFlAH.js";import"./inertValue-C4lxd5IC.js";import"./useTriggerSwitchTransition-8Ro3kQvs.js";import"./useAnchoredPopupScrollLock-XDnOOSfx.js";import"./composite-DrRmP47D.js";import"./ToolbarRootContext-DSsqTgBz.js";import"./PreviewCardPopup-D7NVAAOE.js";import"./use-group-length-DUwYE6aj.js";import"./ProxyLoader-C14ypgLX.js";import"./useTranslation-CIkD-zo7.js";import"./Typography-CkP2Mxe0.js";import"./tooltip-CLCqt0Xj.js";import"./DirectionProvider-Bs7L9ykq.js";import"./SelectSeparator-DkSWobOn.js";import"./ListboxSeparator-D_Mv3suH.js";import"./resolveAriaLabelledBy-B8PWyL6j.js";import"./isElementDisabled-CwHw_lZC.js";import"./useControlled-CZbdfj3R.js";import"./getPseudoElementBounds-CPmFVMGq.js";import"./serializeValue-B8e3iXO-.js";import"./useTypeahead-BPmB1AeR.js";import"./CompositeList-Wxg_CY4c.js";import"./useCompositeListItem-Dlj0qHb9.js";import"./clamp-DyuOe9kr.js";import"./CSPContext-DJPcUyVj.js";import"./documentation-session-C82CDcqZ.js";import"./table-B_9GC0DO.js";/* empty css                       */const{expect:t,userEvent:u,within:r}=__STORYBOOK_MODULE_TEST__,Ri={title:"Foundations/Colors",component:w,tags:["autodocs"],args:{topic:"colors"},parameters:{layout:"fullscreen",controls:{disable:!0},docs:{page:()=>v.jsx(w,{topic:"colors"})}}},n={},s={name:"Compare semantic mappings",tags:["documentation-check"],play:async({canvasElement:i})=>{const o=r(i);await u.click(o.getByRole("button",{name:"Semantic colors"}));const e=x.get("--semantic-color-text-default-darkest-themeDefault");if(!e)throw new Error("Expected the canonical strong text choice.");await u.type(o.getByRole("textbox",{name:"Search tokens"}),e.name),await t(o.getByText("Light",{exact:!0})).toBeVisible(),await t(o.getByText("Dark",{exact:!0})).toBeVisible();const m=o.getByTitle(e.name);await t(m).toBeVisible(),await t(m.closest("a, button")).toBeNull(),await Promise.all(B.map(async a=>{const p=g(e,a),c=i.querySelector(`[data-token='${e.name}'][data-mode='${a}']`);if(!c||!p.color.hex||!p.primitives.length)throw new Error("Expected the selected mapping's foreground value and primitive operands.");await t(c.querySelector(".pf-color-value > code")).toHaveTextContent(p.color.hex),await t(c.querySelector(".pf-color-value > code")).toBeVisible(),await Promise.all(p.primitives.map(async y=>{const d=r(c).getByTitle(y.name);await t(d).toBeVisible(),await t(d.closest("a, button")).toBeNull()}))}))}},l={name:"Trace shared color layers",tags:["documentation-check"],play:async({canvasElement:i})=>{const o=r(i),e=r(o.getAllByRole("table")[0]);await t(e.getByRole("columnheader",{name:"Primitive"})).toBeVisible(),await t(e.getByRole("columnheader",{name:"Color"})).toBeVisible(),await u.click(o.getByRole("button",{name:"Semantic colors"})),await u.type(o.getByRole("textbox",{name:"Search tokens"}),"--semantic-color-text-default-darkest-themeDefault");const m=r(o.getByRole("table"));await Promise.all(["Semantic name","Primitive names","Color"].map(a=>t(m.getByRole("columnheader",{name:a})).toBeVisible())),await t(i.querySelector(".pf-color-value > code")).toHaveTextContent("#171717"),await t(i.querySelector("[data-mode='fundamental/dark'] .pf-color-value > code")).toHaveTextContent("#FFFFFF")}};n.parameters={...n.parameters,docs:{...n.parameters?.docs,source:{originalSource:"{}",...n.parameters?.docs?.source}}};s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{
+  name: "Compare semantic mappings",
+  tags: ["documentation-check"],
+  play: async ({
+    canvasElement
+  }) => {
+    const canvas = within(canvasElement);
+    await userEvent.click(canvas.getByRole("button", {
+      name: "Semantic colors"
+    }));
+    const semantic = tokenByName.get("--semantic-color-text-default-darkest-themeDefault");
+    if (!semantic) throw new Error("Expected the canonical strong text choice.");
+    await userEvent.type(canvas.getByRole("textbox", {
+      name: "Search tokens"
+    }), semantic.name);
+    await expect(canvas.getByText("Light", {
+      exact: true
+    })).toBeVisible();
+    await expect(canvas.getByText("Dark", {
+      exact: true
+    })).toBeVisible();
+    const name = canvas.getByTitle(semantic.name);
+    await expect(name).toBeVisible();
+    await expect(name.closest("a, button")).toBeNull();
+    await Promise.all(publicModes.map(async mode => {
+      const trace = colorTableTrace(semantic, mode);
+      const row = canvasElement.querySelector(\`[data-token='\${semantic.name}'][data-mode='\${mode}']\`) as HTMLElement | null;
+      if (!row || !trace.color.hex || !trace.primitives.length) throw new Error("Expected the selected mapping's foreground value and primitive operands.");
+      await expect(row.querySelector(".pf-color-value > code")).toHaveTextContent(trace.color.hex);
+      await expect(row.querySelector(".pf-color-value > code")).toBeVisible();
+      await Promise.all(trace.primitives.map(async primitive => {
+        const primitiveName = within(row).getByTitle(primitive.name);
+        await expect(primitiveName).toBeVisible();
+        await expect(primitiveName.closest("a, button")).toBeNull();
+      }));
+    }));
+  }
+}`,...s.parameters?.docs?.source}}};l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`{
+  name: "Trace shared color layers",
+  tags: ["documentation-check"],
+  play: async ({
+    canvasElement
+  }) => {
+    const canvas = within(canvasElement);
+    const primitiveTable = within(canvas.getAllByRole("table")[0]);
+    await expect(primitiveTable.getByRole("columnheader", {
+      name: "Primitive"
+    })).toBeVisible();
+    await expect(primitiveTable.getByRole("columnheader", {
+      name: "Color"
+    })).toBeVisible();
+    await userEvent.click(canvas.getByRole("button", {
+      name: "Semantic colors"
+    }));
+    await userEvent.type(canvas.getByRole("textbox", {
+      name: "Search tokens"
+    }), "--semantic-color-text-default-darkest-themeDefault");
+    const table = within(canvas.getByRole("table"));
+    await Promise.all(["Semantic name", "Primitive names", "Color"].map(name => expect(table.getByRole("columnheader", {
+      name
+    })).toBeVisible()));
+    await expect(canvasElement.querySelector(".pf-color-value > code")).toHaveTextContent("#171717");
+    await expect(canvasElement.querySelector("[data-mode='fundamental/dark'] .pf-color-value > code")).toHaveTextContent("#FFFFFF");
+  }
+}`,...l.parameters?.docs?.source}}};const Vi=["Browse","InspectSemanticRole","TraceColorLayers"];export{n as Browse,s as InspectSemanticRole,l as TraceColorLayers,Vi as __namedExportsOrder,Ri as default};
