@@ -1,0 +1,1 @@
+import{r as o}from"./iframe-_56X44Hs.js";import{u as s,a as c}from"./useIsoLayoutEffect-Da_oLy_c.js";function f(e,a){const r=o.useRef(e),t=s(a);c(()=>{r.current!==e&&t(r.current),r.current=e},[e,t])}export{f as u};
