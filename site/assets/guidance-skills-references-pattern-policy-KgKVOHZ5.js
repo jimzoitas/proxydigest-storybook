@@ -1,0 +1,5 @@
+import{j as e}from"./iframe-D4jK_Ide.js";import{useMDXComponents as s}from"./index-DwJ5OkRW.js";import{M as r,a as i}from"./blocks-h3aeRm0c.js";import{s as c,a}from"./skill-document-B1jGaBaL.js";import"./preload-helper-PPVm8Dsz.js";import"./index-7RPOHy_v.js";import"./index-63yOePes.js";import"./index-C_Uk1iwP.js";function o(t){const n={code:"code",p:"p",...s(),...t.components};return e.jsxs(e.Fragment,{children:[e.jsx(r,{title:"Guidance/Skills/References/Pattern Policy"}),`
+`,e.jsx(n.p,{children:"Complete repository-owned design-system instructions. Current user instructions and applicable repository guidance take precedence. Inclusion here does not claim that this workflow or all its checks have been executed."}),`
+`,e.jsxs(n.p,{children:["Source: ",e.jsx(n.code,{children:"skills/references/pattern-policy.md"}),"."]}),`
+`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Digest Factory skills"}),`
+`,e.jsx(i,{options:a,children:c("skills/references/pattern-policy.md")})]})}function k(t={}){const{wrapper:n}={...s(),...t.components};return n?e.jsx(n,{...t,children:e.jsx(o,{...t})}):o(t)}export{k as default};
