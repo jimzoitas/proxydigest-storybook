@@ -1,1 +1,0 @@
-import{r as o}from"./iframe-DWzZ4I_g.js";function p(r,t){return!r||!o.isValidElement(t)?!0:typeof t.type=="string"?t.type==="button":t.props.asChild?p(!0,t.props.children):!(t.props.href!==void 0||t.props.to!==void 0)}export{p as i};

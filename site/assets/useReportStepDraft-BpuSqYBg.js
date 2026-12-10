@@ -1,0 +1,1 @@
+import{r}from"./iframe-B8jzEEzP.js";import{u as a,V as p}from"./store-C2oTPfWO.js";function c(){const t=a(),s=r.useId();return r.useCallback(e=>t(p({key:s,isDraft:e})),[t,s])}export{c as u};
