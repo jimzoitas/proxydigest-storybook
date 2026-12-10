@@ -1,0 +1,1 @@
+import{j as s}from"./iframe-CZds3Nmi.js";import{c as t}from"./cn-a2cGjBH1.js";function n({className:e,...o}){return s.jsx("div",{className:t("pf-skeleton",e),...o})}n.__docgenInfo={description:"",methods:[],displayName:"Skeleton"};export{n as S};
