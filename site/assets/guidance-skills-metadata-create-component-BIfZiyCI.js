@@ -1,5 +1,0 @@
-import{j as t}from"./iframe-C26-25S-.js";import{useMDXComponents as s}from"./index-BWB-6205.js";import{M as i,a}from"./blocks-Dv54ETCz.js";import{s as r,a as l}from"./skill-document-pBpvcxe9.js";import"./preload-helper-PPVm8Dsz.js";import"./index-ChId7KgD.js";import"./index-CV_IvwH7.js";import"./index-D3foNAjU.js";function o(e){const n={code:"code",p:"p",...s(),...e.components};return t.jsxs(t.Fragment,{children:[t.jsx(i,{title:"Guidance/Skills/Metadata/Create Component"}),`
-`,t.jsx(n.p,{children:"Complete UI metadata for this design-system skill. This configures its display and default prompt; it is not evidence that the skill has run."}),`
-`,t.jsxs(n.p,{children:["Source: ",t.jsx(n.code,{children:"skills/create-component/agents/openai.yaml"}),"."]}),`
-`,t.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Digest Factory skills"}),`
-`,t.jsx(a,{options:l,children:r("skills/create-component/agents/openai.yaml")})]})}function j(e={}){const{wrapper:n}={...s(),...e.components};return n?t.jsx(n,{...e,children:t.jsx(o,{...e})}):o(e)}export{j as default};
