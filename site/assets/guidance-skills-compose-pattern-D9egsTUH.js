@@ -1,5 +1,0 @@
-import{j as e}from"./iframe-BaHxLDyn.js";import{useMDXComponents as n}from"./index-CWg-lN7d.js";import{M as r,a as i}from"./blocks-W4qjw8T2.js";import{s as c,a}from"./skill-document-CHQxamEi.js";import"./preload-helper-PPVm8Dsz.js";import"./index-CgrjELQy.js";import"./index-7y2eobVw.js";import"./index-9JMMWinK.js";function s(t){const o={code:"code",p:"p",...n(),...t.components};return e.jsxs(e.Fragment,{children:[e.jsx(r,{title:"Guidance/Skills/Compose Pattern"}),`
-`,e.jsx(o.p,{children:"Complete repository-owned design-system instructions. Current user instructions and applicable repository guidance take precedence. Inclusion here does not claim that this workflow or all its checks have been executed."}),`
-`,e.jsxs(o.p,{children:["Source: ",e.jsx(o.code,{children:"skills/compose-pattern/SKILL.md"}),"."]}),`
-`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Digest Factory skills"}),`
-`,e.jsx(i,{options:a,children:c("skills/compose-pattern/SKILL.md")})]})}function j(t={}){const{wrapper:o}={...n(),...t.components};return o?e.jsx(o,{...t,children:e.jsx(s,{...t})}):s(t)}export{j as default};
