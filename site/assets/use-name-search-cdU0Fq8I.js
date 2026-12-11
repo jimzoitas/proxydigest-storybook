@@ -1,0 +1,1 @@
+import{r as t}from"./iframe-XsTk5F-n.js";import{u as n}from"./use-api-HP3_xdY0.js";function p(a){const{apiRequest:e}=n();return t.useCallback(async s=>((await e({url:a,params:{filters:[{name:"name",op:"ilike",val:`%${s}%`}]}}))?.data??[]).map(r=>({label:r.name,value:r.id.toString()})),[e,a])}export{p as u};
