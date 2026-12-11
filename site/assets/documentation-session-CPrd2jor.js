@@ -1,0 +1,1 @@
+import{r as n}from"./iframe-C26-25S-.js";const i=new Map,f=n.createContext(void 0);function m(t){if(!t)return;let s=i.get(t);return s||(s=new Map,i.set(t,s)),s}function p(t,s){const e=n.useContext(f),[r,a]=n.useState(()=>e?.has(t)?e.get(t):s);return[r,o=>a(c=>{const u=typeof o=="function"?o(c):o;return e?.set(t,u),u})]}export{f as D,m as d,p as u};
