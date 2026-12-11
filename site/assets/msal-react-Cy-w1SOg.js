@@ -1,1 +1,0 @@
-import{j as e}from"./iframe-D5_-_7b-.js";import"./index-BQtWxsvZ.js";function r({children:t}){return e.jsx(e.Fragment,{children:t})}r.__docgenInfo={description:"",methods:[],displayName:"AuthenticatedTemplate",props:{children:{required:!1,tsType:{name:"ReactNode"},description:""}}};export{r as A};
