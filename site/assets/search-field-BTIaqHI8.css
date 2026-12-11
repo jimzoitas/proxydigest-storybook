@@ -1,0 +1,1 @@
+@layer pf-pages{.pf-search-field-story-stack{display:grid;gap:var(--group-input-space-compact);max-inline-size:var(--group-input-size-measure-broad)}.pf-search-field-story-widths{inline-size:min(var(--group-input-extent-full),var(--group-input-size-measure-wide-fixed))}}
