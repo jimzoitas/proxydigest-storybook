@@ -1,0 +1,9 @@
+import{j as e}from"./iframe-D4Z_QVOC.js";/* empty css                      */import{S as o}from"./StatusIndicator-C4SgfLqw.js";import"./preload-helper-PPVm8Dsz.js";import"./cn-a2cGjBH1.js";import"./clsx-B-dksMZM.js";const i=["default","success","warning","error","info","muted","categorical","gradient"],u={title:"Components/Feedback/Status indicator",component:o,tags:["autodocs"],parameters:{docs:{description:{component:"A noninteractive pill for a short label. Medium is the shared size for input kinds and count distribution legends. The categorical variant uses the chart’s paired --pf-status-indicator-category-fill and --pf-status-indicator-category-text properties, with a neutral fallback. Always give the category or status a text label."}},controls:{include:["children","variant","size"]}},args:{children:"In progress",variant:"default",size:"sm"},argTypes:{children:{control:"text"},variant:{control:"select",options:i},size:{control:"inline-radio",options:["sm","md"]}}},t={},a={render:()=>e.jsx("div",{className:"pf-story-stack",children:["sm","md"].map(s=>e.jsx("div",{className:"pf-story-status-indicator-controls",children:i.map(r=>e.jsxs(o,{size:s,variant:r,children:[r," · ",s]},r))},s))})};t.parameters={...t.parameters,docs:{...t.parameters?.docs,source:{originalSource:"{}",...t.parameters?.docs?.source}}};a.parameters={...a.parameters,docs:{...a.parameters?.docs,source:{originalSource:`{
+  render: () => <div className="pf-story-stack">
+      {(["sm", "md"] as const).map(size => <div key={size} className="pf-story-status-indicator-controls">
+          {variants.map(variant => <StatusIndicator key={variant} size={size} variant={variant}>
+              {variant} · {size}
+            </StatusIndicator>)}
+        </div>)}
+    </div>
+}`,...a.parameters?.docs?.source}}};const g=["Playground","VariantsAndSizes"];export{t as Playground,a as VariantsAndSizes,g as __namedExportsOrder,u as default};
