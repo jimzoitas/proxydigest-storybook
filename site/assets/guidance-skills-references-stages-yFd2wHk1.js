@@ -1,0 +1,5 @@
+import{j as e}from"./iframe-BQpxr49o.js";import{useMDXComponents as o}from"./index-AVAy9svQ.js";import{M as r,a as i}from"./blocks-D_cm37Cc.js";import{s as c,a}from"./skill-document-BoUvbVOD.js";import"./preload-helper-PPVm8Dsz.js";import"./index-GPjCnkd9.js";import"./index-BUIe47ws.js";import"./index-DwXbNdlV.js";function n(s){const t={code:"code",p:"p",...o(),...s.components};return e.jsxs(e.Fragment,{children:[e.jsx(r,{title:"Guidance/Skills/References/Stages"}),`
+`,e.jsx(t.p,{children:"Complete repository-owned design-system instructions. Current user instructions and applicable repository guidance take precedence. Inclusion here does not claim that this workflow or all its checks have been executed."}),`
+`,e.jsxs(t.p,{children:["Source: ",e.jsx(t.code,{children:"skills/systemize-repo/references/stages.md"}),"."]}),`
+`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Digest Factory skills"}),`
+`,e.jsx(i,{options:a,children:c("skills/systemize-repo/references/stages.md")})]})}function k(s={}){const{wrapper:t}={...o(),...s.components};return t?e.jsx(t,{...s,children:e.jsx(n,{...s})}):n(s)}export{k as default};
