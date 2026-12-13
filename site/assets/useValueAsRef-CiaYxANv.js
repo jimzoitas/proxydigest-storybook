@@ -1,0 +1,1 @@
+import{a as r}from"./useIsoLayoutEffect-N2O5Q6ma.js";import{u as n}from"./useRenderElement-DaemTGC-.js";function c(e){const t=n(f,e).current;return t.next=e,r(t.effect),t}function f(e){const t={current:e,next:e,effect:()=>{t.current=t.next}};return t}export{c as u};
