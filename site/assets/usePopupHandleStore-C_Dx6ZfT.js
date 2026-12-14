@@ -1,0 +1,1 @@
+import{r as e}from"./iframe-dabBkAVH.js";import{s as u}from"./index-CiFF1gwA.js";import{N as n}from"./useRenderElement-rc2JF_xQ.js";function f(r){const t=e.useCallback(o=>r===void 0?n:r.subscribeStore(o),[r]),s=e.useCallback(()=>r===void 0?void 0:r.store,[r]);return u.useSyncExternalStore(t,s,()=>r?.serverStore)}export{f as u};
