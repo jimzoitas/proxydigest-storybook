@@ -1,0 +1,9 @@
+import{j as r}from"./iframe-Cp_sHRq3.js";import{C as o,a as i,b as c,c as p,d,e as m}from"./card-OIKK0p8n.js";import{B as l}from"./button-h1w3e3I-.js";import"./preload-helper-PPVm8Dsz.js";import"./useRender-DTSzhKjJ.js";import"./useRenderElement-BLf1H7vI.js";import"./cn-M6QGW1UD.js";import"./clsx-B-dksMZM.js";import"./indicator-CAjBtBRZ.js";import"./Button-ByVFBI5d.js";import"./useButton-BJyDTRDn.js";import"./floating-ui.utils.dom-D5l3PkOu.js";import"./useIsoLayoutEffect-BrSAgmqV.js";import"./formatErrorMessage-ChoxhDD1.js";import"./loader-circle-CWXd41I_.js";import"./createLucideIcon-DLHfsfLR.js";const D={title:"Design System Package/Card",component:o,parameters:{controls:{include:["children","appearance","surface"]}},args:{children:"Related recipe information.",appearance:"raised"},argTypes:{children:{control:"text"},appearance:{control:"inline-radio",options:["raised","flat"]},surface:{control:"inline-radio",options:["raised","muted"]}},render:({children:t,...n})=>r.jsxs(o,{...n,className:"pf-card-story-frame",children:[r.jsxs(i,{children:[r.jsx(c,{render:r.jsx("h2",{}),children:"Oat drink"}),r.jsx(p,{children:"Recipe overview"})]}),r.jsx(d,{children:t}),r.jsx(m,{children:r.jsx(l,{children:"Open recipe"})})]})},e={},a={args:{surface:"muted"}},s={args:{appearance:"flat"}};e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:"{}",...e.parameters?.docs?.source}}};a.parameters={...a.parameters,docs:{...a.parameters?.docs,source:{originalSource:`{
+  args: {
+    surface: "muted"
+  }
+}`,...a.parameters?.docs?.source}}};s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{
+  args: {
+    appearance: "flat"
+  }
+}`,...s.parameters?.docs?.source}}};const E=["Playground","Muted","Flat"];export{s as Flat,a as Muted,e as Playground,E as __namedExportsOrder,D as default};
