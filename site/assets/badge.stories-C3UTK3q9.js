@@ -1,1 +1,0 @@
-import{c as s}from"./cn-M6QGW1UD.js";import{u as m}from"./useRender-CryY0McL.js";import{m as p}from"./useRenderElement-DEUxJ01l.js";function u({tone:a,render:r,className:e,ref:t,...o}){return m({defaultTagName:"span",render:r,ref:t,state:{tone:a},props:p({className:s("pf-category-swatch",e)},o)})}export{u as C};
