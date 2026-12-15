@@ -1,0 +1,1 @@
+import{r as e,j as i}from"./iframe-BsAl6Sa_.js";import{D as n}from"./DirectionContext-DV8-hmN6.js";const x=function(r){const{direction:t="ltr"}=r,o=e.useMemo(()=>({direction:t}),[t]);return i.jsx(n.Provider,{value:o,children:r.children})};export{x as D};

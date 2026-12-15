@@ -1,0 +1,5 @@
+import{j as e}from"./iframe-BsAl6Sa_.js";import{useMDXComponents as n}from"./index-Da_9V5QW.js";import{M as i,a as r}from"./blocks-qqsD8g3V.js";import{s as c,a}from"./skill-document-DqqmQH89.js";import"./preload-helper-PPVm8Dsz.js";import"./index-CzcO0qz7.js";import"./index-B9TONg8Z.js";import"./index-BgeSxt39.js";function o(s){const t={code:"code",p:"p",...n(),...s.components};return e.jsxs(e.Fragment,{children:[e.jsx(i,{title:"Guidance/Skills/Systemize Repo"}),`
+`,e.jsx(t.p,{children:"Complete repository-owned design-system instructions. Current user instructions and applicable repository guidance take precedence. Inclusion here does not claim that this workflow or all its checks have been executed."}),`
+`,e.jsxs(t.p,{children:["Source: ",e.jsx(t.code,{children:"skills/systemize-repo/SKILL.md"}),"."]}),`
+`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Digest Factory skills"}),`
+`,e.jsx(r,{options:a,children:c("skills/systemize-repo/SKILL.md")})]})}function j(s={}){const{wrapper:t}={...n(),...s.components};return t?e.jsx(t,{...s,children:e.jsx(o,{...s})}):o(s)}export{j as default};
