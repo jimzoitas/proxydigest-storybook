@@ -1,0 +1,1 @@
+@layer pf-pages{.pf-story-accordion-columns{grid-template-columns:var(--group-surface-space-regular) minmax(0,1fr) minmax(0,1fr);text-align:start}.pf-story-accordion-row{display:grid;align-items:center;gap:var(--group-surface-spacing-compact);padding:var(--group-surface-spacing-compact) var(--group-surface-space-regular)}}
