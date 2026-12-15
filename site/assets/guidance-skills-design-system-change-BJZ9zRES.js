@@ -1,5 +1,0 @@
-import{j as e}from"./iframe-BEV99J4v.js";import{useMDXComponents as o}from"./index-BMhFE9UB.js";import{M as i,a as r}from"./blocks-DHX7Q_--.js";import{s as c,a}from"./skill-document-CB43RSQ4.js";import"./preload-helper-PPVm8Dsz.js";import"./index-hjlM5taA.js";import"./index-DBGqb66k.js";import"./index-DHm0A_DX.js";function t(s){const n={code:"code",p:"p",...o(),...s.components};return e.jsxs(e.Fragment,{children:[e.jsx(i,{title:"Guidance/Skills/Design System Change"}),`
-`,e.jsx(n.p,{children:"Complete repository-owned design-system instructions. Current user instructions and applicable repository guidance take precedence. Inclusion here does not claim that this workflow or all its checks have been executed."}),`
-`,e.jsxs(n.p,{children:["Source: ",e.jsx(n.code,{children:"skills/design-system-change/SKILL.md"}),"."]}),`
-`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Digest Factory skills"}),`
-`,e.jsx(r,{options:a,children:c("skills/design-system-change/SKILL.md")})]})}function k(s={}){const{wrapper:n}={...o(),...s.components};return n?e.jsx(n,{...s,children:e.jsx(t,{...s})}):t(s)}export{k as default};

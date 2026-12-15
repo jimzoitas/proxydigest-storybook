@@ -1,5 +1,0 @@
-import{j as a}from"./iframe-BEV99J4v.js";import{P as o}from"./progress-PkPI7t-T.js";import"./preload-helper-PPVm8Dsz.js";import"./cn-M6QGW1UD.js";import"./clsx-B-dksMZM.js";import"./ProgressIndicator-CtP5mbLo.js";import"./visuallyHidden-BsIGJQ4u.js";import"./valueToPercent-BBYIR6De.js";import"./stringifyLocale-BMPUsiav.js";import"./clamp-DyuOe9kr.js";import"./useRenderElement-Be_yXVG8.js";import"./formatErrorMessage-ChoxhDD1.js";const y={title:"Design System Package/Progress",component:o,parameters:{controls:{include:["value","max"]}},args:{value:40,max:100,"aria-label":"Upload"},argTypes:{value:{control:{type:"range",min:0,max:100}},max:{control:"number"}},render:s=>a.jsx("div",{className:"pf-progress-story-frame",children:a.jsx(o,{...s})})},r={},e={args:{value:null}};r.parameters={...r.parameters,docs:{...r.parameters?.docs,source:{originalSource:"{}",...r.parameters?.docs?.source}}};e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`{
-  args: {
-    value: null
-  }
-}`,...e.parameters?.docs?.source}}};const P=["Playground","Indeterminate"];export{e as Indeterminate,r as Playground,P as __namedExportsOrder,y as default};
