@@ -1,0 +1,1 @@
+const t=["label","nutriscore","trafficlights","nutritioninfo"],n=i=>t.includes(i),r={trafficlights:["portion_grams"],nutritioninfo:["serving_size"]},o={summary:"summary",detail:"details",radar:"radar",label:"label",nutriscore:"nutriscore",trafficlights:"traffic_lights",nutritioninfo:"nutrition_info_box",contribution:"ingredient_contribution"};export{r as L,o as N,n as i};
