@@ -1,0 +1,167 @@
+import{j as a,r as v}from"./iframe-D5cnU-Q5.js";/* empty css                      */import{B as h}from"./button-CMPsZLmO.js";import{I as O}from"./input-DZwDs1KU.js";import{G as W}from"./GradientIcon-D3Rxnrtx.js";import{A as j}from"./AIComposer-BCAAnfdV.js";import{C as H,a as L,b as E,c as q,d as S}from"./ConversationWorkspace-dfrTiNEP.js";import{L as I}from"./layers-CRyDDu-Y.js";import{E as z}from"./ellipsis-rIA7zRDW.js";import{M}from"./maximize-2-CZQinrmC.js";import{X as _}from"./x-C6GLKq65.js";import{C as D}from"./chevron-down-ChYyxLBN.js";import{M as F}from"./message-square-cSQa-bCl.js";import"./preload-helper-PPVm8Dsz.js";import"./index-B8k91cqS.js";import"./clsx-B-dksMZM.js";import"./slot-B6-q9IFB.js";import"./useRender-BmWnGMdM.js";import"./useRenderElement-JCIFqEXl.js";import"./Indicator-Bhl0afPc.js";import"./cn-a2cGjBH1.js";import"./Button-DrFMoR_0.js";import"./useButton-D3s3U2v5.js";import"./floating-ui.utils.dom-D5l3PkOu.js";import"./useIsoLayoutEffect-CXfdBHlt.js";import"./formatErrorMessage-ChoxhDD1.js";import"./loader-circle-DBAVi8DP.js";import"./createLucideIcon-B58riMH_.js";import"./field-presentation-D2SkIjQt.js";/* empty css                    */import"./prompt-input-BKvPw4e8.js";import"./textarea-CMdU_0PV.js";import"./tooltip-CAe4s6ng.js";/* empty css                 */import"./overlay-anchored-Gvz133Ma.js";import"./numeric-defaults-C8oNDY07.js";import"./TooltipProvider-2JNLM-nf.js";import"./ReactStore-aD4u01L-.js";import"./index-hOQfYw2U.js";import"./index-Dag_H3TU.js";import"./addEventListener-C7Nm7Zds.js";import"./reason-parts-CiUo_VvW.js";import"./visuallyHidden-BsIGJQ4u.js";import"./composite-T_9edw3G.js";import"./constants-BV1HYWpt.js";import"./owner-CvMgaIeV.js";import"./index-BX2-GFe-.js";import"./with-selector-DutPb5GX.js";import"./FloatingRootStore-BX0oj42-.js";import"./useOpenChangeComplete-BEA2dr5x.js";import"./useAnimationFrame-D__YizHB.js";import"./useOnMount-DaYv3Fts.js";import"./useTimeout-DUghPPSd.js";import"./element-BwB3TpQJ.js";import"./useTransitionStatus-CGwK3W5V.js";import"./store-Bl3uI0ul.js";import"./useValueAsRef-DC5xFxBB.js";import"./useBaseUiId-BOocwKDi.js";import"./safePolygon-n589HrYv.js";import"./useFocus-BBJ-LZeG.js";import"./usePopupHandleStore-9kbEy_yz.js";import"./FloatingPortalLite-CqWKTDFR.js";import"./usePositioner-DPsd9S96.js";import"./DirectionContext-CJhLdfAX.js";import"./as-child-button-LYfs4pRI.js";import"./overlay-events-GYID8-uv.js";/* empty css                            */import"./PopoverPopup-CScnkriQ.js";import"./useTriggerFocusGuards-CVTy6Nnx.js";import"./useOpenInteractionType-C1XNMruC.js";import"./useValueChanged-WccA2QYp.js";import"./inertValue-DJvibJd9.js";import"./useTriggerSwitchTransition-DdlTQPe5.js";import"./useAnchoredPopupScrollLock-CqqGhKdt.js";import"./composite-DrRmP47D.js";import"./ToolbarRootContext-Du1AaatY.js";import"./PreviewCardPopup-D6yHycN-.js";import"./use-group-length-C7oEBG2h.js";import"./file-upload-BwXrqnRd.js";import"./select-CKnuX634.js";import"./multi-search-select-CqlBJqzU.js";import"./command-parts-DcV9RG1s.js";import"./Input-DMK4Y6xa.js";import"./useSetFieldFocused-x1YVYsZb.js";import"./search-DVoU0zdQ.js";import"./popover-DPS4kndj.js";import"./ProxyLoader-wmcnbiep.js";import"./useTranslation-B03htY9T.js";import"./Typography-Bko1xaUJ.js";import"./check-D7gRh3xW.js";import"./DirectionProvider-BPaCSznM.js";import"./chevron-up-XrY_YQXw.js";import"./SelectSeparator-DB5Mp7KG.js";import"./ListboxSeparator-csGjWGl2.js";import"./resolveAriaLabelledBy-B8PWyL6j.js";import"./isElementDisabled-CwHw_lZC.js";import"./useControlled-60mtHsb_.js";import"./getPseudoElementBounds-B71FfcYE.js";import"./serializeValue-B8e3iXO-.js";import"./useTypeahead-DjRwpFov.js";import"./CompositeList-BgzQiJta.js";import"./useCompositeListItem-CJC69uoV.js";import"./clamp-DyuOe9kr.js";import"./CSPContext-B1ti_0xl.js";import"./composed-typography-C9x75tIa.js";import"./button-DOoznNje.js";import"./indicator-BFJfjywQ.js";import"./cn-M6QGW1UD.js";import"./arrow-up-right-WUNOjMgL.js";import"./sparkles-Wz0618rU.js";import"./square-Hvpkl8Bl.js";import"./arrow-up-DuvyApV9.js";import"./paperclip-DBMA43yu.js";import"./book-open-BHbgJK6A.js";import"./book-DZ1r2R8L.js";import"./plus-Dsb1XK10.js";import"./icon-Dq25taWp.js";import"./text-B2vkQNML.js";import"./shield-alert-DlKAdkfA.js";import"./sheet-VcQfCQkU.js";import"./overlay-dialog-CBCgOcvZ.js";import"./AlertDialogTrigger-CarQLoRF.js";import"./DialogTrigger-imhGmTj0.js";import"./DialogRoot-C4OkjMqi.js";import"./use-mobile-Cu43nSmx.js";import"./chevron-right-B5pm2l5o.js";const V="# Conversation Workspace\n\nConversationWorkspace composes a conversation tab rail, a persistent central conversation region and an artifact panel. Conversation tabs and the New chat action use the same MessageSquare glyph as Home. Its supporting parts are ConversationHeader, ConversationNewChat, ConversationMemberAvatar and ConversationArtifactGroup. ProxyAIWorkspace is a compatibility export of this same component.\n\nThe host supplies actual conversation items, selected state, permission-disabled items, accessible labels, context, artifacts and the conversation/composer. It retains routing, sessions, uploads, draft persistence, authentication and transport. The component does not create, save, merge or upload application data.\n\nEach navigation item may supply `activity: { busy, label }`. A true busy state with a nonblank localized label shows the shared loader over its icon, adds the description below its title when expanded, and includes it in the tab's accessible name and tooltip. Activity alone never disables selection; the host owns permission and transport restrictions. Missing, idle or blank activity renders no status. Tabs and New chat use the actual native button as the shared Tooltip trigger; keyboard selection and roving focus are retained.\n\n## Responsive behavior\n\nAn explicit artifact count of zero keeps the panel closed until requested, including at roomy widths. A header render function receives the empty collection’s accessible action so it can sit beside other header controls. A static header retains the rail trigger. Empty panels omit the search field. Populated collections keep their responsive panel and search.\n\nThe component measures its own allocated width with ResizeObserver and reads `--group-conversation-workspace-roomy-width` from its computed Conversation tokens. It does not infer available space from a desktop viewport. At or above that threshold, the conversation rail and populated artifact panel are pinned open. Below it, the conversation rail keeps icon tabs with accessible names and the artifact trigger opens or closes its panel. On mobile, artifacts open in the shared Sheet, with Escape dismissal and focus restored to the artifact trigger.\n\nThere is no separate Expand/Collapse chats control. `surface` identifies full-page or side-panel placement; measured available space decides expansion. Resizing or toggling artifacts preserves the central child subtree and its live composer. Artifact panel contents may unmount when closed, so durable artifact state belongs to the host.\n\nInside the workspace navigation header, ConversationNewChat uses the owned 36px action-height token. Standalone ConversationNewChat keeps its 44px row height. Collapsed conversation tabs use the 44px minimum without expanded padding; expanded tabs retain their 12px padding and grow with supplied activity text. These part styles belong to the shared Conversation component, not application overrides.\n\n## Public composition\n\n| Input                                                              | Responsibility                                                                                                                                                                        |\n| ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| `navigation`                                                       | Stable IDs, labels, optional icons and activity, active/disabled state and selection callbacks. The component renders the supplied order without fetching or inventing conversations. |\n| `navigationLabel`, `newChat`                                       | Name the vertical tablist and provide the actual new-chat control. ConversationNewChat supplies the shared text/icon treatment.                                                       |\n| `navigationStatus`, `navigationFooter`                             | Optional information shown when the conversation rail is expanded.                                                                                                                    |\n| `header`, `context`                                                | Supply ConversationHeader and available context. The component owns their placement.                                                                                                  |\n| `artifactsLabel`, `artifacts`, `artifactsSearch`, `artifactsCount` | Supply the artifact title, contents, optional search and count. The host owns filtering and counts. Use ConversationArtifactGroup for Inputs/Outputs.                                 |\n| `children`                                                         | The live conversation and composer remain mounted while the surrounding layout changes.                                                                                               |\n| `labels`                                                           | Accessible artifact open/close labels. The former chat expansion labels remain compatibility inputs and do not create hidden actions.                                                 |\n| `navigationSearch`                                                 | Retained compatibility input; the current fixed-tab composition does not render a separate chat search region.                                                                        |\n\nPass plain text as `ConversationHeader`'s `title` and an accessible icon button as `titleAction` to place a switcher beside the title. This keeps the icon, title, switcher and trailing actions on one row. Long titles and subtitles truncate. Include the full title in the switcher's accessible name. The host can place sharing in the actions menu. Without a title action, the header keeps its wrapping layout. ConversationMemberAvatar displays initials derived from the supplied name and retains that full accessible name. ConversationArtifactGroup shows its supplied count, displays the supplied empty message when that count is zero, and exposes an independently controlled native disclosure button. Counts must reflect available data; unknown quantities should be represented by the host rather than fabricated as zero.\n\n## Keyboard and ownership\n\nThe selected enabled conversation is the tab stop; without a selection, the first enabled tab is reachable. Up/Down wrap through enabled conversations, Home/End select the first/last enabled conversation, and selection focuses that tab and calls its host callback. The active tab controls the central tabpanel. Disabled tabs remain visible but cannot be selected by pointer or keyboard.\n\nConversation-owned group → semantic → primitive tokens own the frame, rails, selected row, typography, spacing and artifact parts. Composed Button, Input, Sheet and AIComposer retain their own defaults. Patterns and application hosts supply content and callbacks without restyling these parts.\n\nThe playground uses the actual component and AIComposer with local fixture state. Its width control changes the host space. Narrow and Keyboard Navigation exercise artifacts, retained drafts and tab navigation. Compact Header verifies a separate title and switcher beside four actions in a 340px header. Native geometry checks that the controls stay on one row within the header. Browser-only assertions check actual pane bounds and measured expansion; portable stories deliberately skip geometry when the environment reports zero layout. Unit tests with ResizeObserver/computed-token mocks verify state transitions, keyboard behavior and focus, not browser geometry or live service behavior. `ConversationWorkspace.contract.json` records the requirements and evidence boundaries.\n",{expect:t,userEvent:l,waitFor:P,within:r}=__STORYBOOK_MODULE_TEST__,K={expandChats:"Expand chats",collapseChats:"Collapse chats",expandArtifacts:"Open artifacts",collapseArtifacts:"Close artifacts"};function G({frameWidth:o,surface:e,hasOutput:n,backgroundWork:i}){const[s,d]=v.useState(""),[c,u]=v.useState("research"),[k,p]=v.useState("No message submitted"),[m,A]=v.useState(""),T=n&&"Draft specification".toLowerCase().includes(m.toLowerCase());return a.jsx("div",{style:{width:o,maxWidth:"100%",height:"75vh"},children:a.jsxs(H,{surface:e,navigationLabel:"Chats",navigation:[{id:"research",label:"Oat research",active:c==="research",onSelect:()=>u("research")},{id:"unavailable",label:"Unavailable conversation",disabled:!0,onSelect:()=>{}},{id:"recipe",label:"Recipe development",activity:i?{busy:!0,label:"Agent working"}:void 0,active:c==="recipe",onSelect:()=>u("recipe")}],newChat:a.jsx(S,{onClick:()=>p("New chat requested"),children:"New chat"}),navigationStatus:a.jsx("p",{className:"pf-story-note",children:"2 available conversations"}),header:R=>a.jsx(E,{title:c==="research"?"Oat research":"Recipe development",subtitle:"Sample project",actions:a.jsxs(a.Fragment,{children:[R,a.jsx(q,{name:"Alex Morgan"})]})}),artifactsLabel:"Artifacts",artifactsCount:n?1:0,artifactsSearch:a.jsx(O,{label:"Search artifacts",value:m,onChange:R=>A(R.target.value)}),artifacts:n&&T?a.jsx(L,{label:"Outputs",count:1,emptyMessage:"No outputs yet",children:a.jsx(h,{variant:"ghost",onClick:()=>p("Draft specification opened"),children:"Draft specification"})}):a.jsx("p",{children:n?"No matching artifacts.":"No artifacts in this chat yet."}),labels:K,children:[a.jsxs("div",{className:"pf-story-section-content",style:{flex:1,minHeight:0,overflow:"auto"},children:[a.jsx("p",{className:"pf-story-body",children:"The selected conversation remains in this pane while the host changes width or the artifact panel opens."}),a.jsx("output",{"aria-label":"Last action",children:k})]}),a.jsx("div",{className:"pf-story-section-content",children:a.jsx(j,{value:s,onValueChange:d,placeholder:"Write a message",contextAction:{label:"Add context",emphasis:"ghost",onClick:()=>p("Context requested")},onSubmit:()=>p(s)})})]})})}const da={title:"Components/ProxyAI/Conversation Workspace",component:G,tags:["autodocs"],parameters:{layout:"fullscreen",docs:{description:{component:V}}},args:{frameWidth:1280,surface:"full-page",hasOutput:!0,backgroundWork:!1},argTypes:{frameWidth:{control:{type:"range",min:320,max:1600,step:40}},surface:{control:"inline-radio",options:["full-page","side-panel"]},hasOutput:{control:"boolean"},backgroundWork:{control:"boolean"}}};async function N(o){const e=o.querySelector(".pf-conversation-workspace"),n=o.querySelector(".pf-conversation-workspace__navigation"),i=o.querySelector(".pf-conversation-workspace__main");if(t(e).not.toBeNull(),t(i).not.toBeNull(),!e||!i||!n||e.clientWidth===0)return;const s=Number.parseFloat(getComputedStyle(e).getPropertyValue("--group-conversation-workspace-roomy-width")),d=Number.parseFloat(getComputedStyle(e).getPropertyValue("--group-layout-mobile-breakpoint"));await P(()=>t(n.dataset.expanded).toBe(String(e.clientWidth>=s&&window.innerWidth>=d))),t(i.getBoundingClientRect().width).toBeGreaterThan(e.clientWidth/3),t(e.scrollWidth).toBeLessThanOrEqual(e.clientWidth+1);const c=r(n).getByRole("button",{name:"New chat"});t(c.getBoundingClientRect().height).toBe(36);const u=r(n).getAllByRole("tab"),k=r(n).getByRole("tab",{selected:!0}),p=getComputedStyle(k).backgroundColor;if(t(p).not.toBe(getComputedStyle(n).backgroundColor),e.closest(".dark")||t(p).toBe(getComputedStyle(i).backgroundColor),n.dataset.expanded==="false")for(const m of u)t(m.getBoundingClientRect().height).toBe(44),t(getComputedStyle(m).paddingTop).toBe("0px"),t(getComputedStyle(m).paddingBottom).toBe("0px")}const b={play:({canvasElement:o})=>N(o)},g={args:{frameWidth:560,surface:"side-panel"},parameters:{docs:{description:{story:"In light mode the chat rail and artifact counter share a secondary surface. The selected tab matches the conversation canvas. In dark mode the rail retains its translucent fill and the selected tab stays distinct."}}},play:async({canvasElement:o})=>{await N(o);const e=r(o),n=e.getByRole("textbox",{name:"Write a message"});await l.type(n,"Keep this draft"),await l.click(e.getByRole("button",{name:"Open artifacts"})),t(e.getByRole("button",{name:"Close artifacts"})).toHaveAttribute("aria-expanded","true"),t(e.getByRole("textbox",{name:"Write a message"})).toBe(n),await l.click(e.getByRole("button",{name:"Close artifacts"})),t(n).toHaveValue("Keep this draft")}},y={args:{hasOutput:!1},play:async({canvasElement:o})=>{const e=r(o),n=e.getByRole("button",{name:"Open artifacts"});t(n).toHaveAttribute("aria-expanded","false"),await l.click(n),await t(r(o.ownerDocument.body).getByText("No artifacts in this chat yet.")).toBeVisible(),t(e.queryByRole("textbox",{name:"Search artifacts"})).toBeNull()}},f={render:()=>a.jsx("div",{style:{width:340,maxWidth:"100%"},children:a.jsx(E,{icon:a.jsx(W,{icon:F,size:"xs"}),title:"New chat",titleAction:a.jsx(h,{variant:"ghost",size:"small",iconOnly:!0,"aria-label":"Switch chat: New chat",children:a.jsx(D,{})}),subtitle:"Sample recipe",actions:a.jsxs(a.Fragment,{children:[a.jsx(h,{variant:"ghost",size:"medium",iconOnly:!0,"aria-label":"Artifacts",children:a.jsx(I,{})}),a.jsx(h,{variant:"ghost",size:"small",iconOnly:!0,"aria-label":"More actions",children:a.jsx(z,{})}),a.jsx(h,{variant:"ghost",size:"small",iconOnly:!0,"aria-label":"Expand chat",children:a.jsx(M,{})}),a.jsx(h,{variant:"ghost",size:"small",iconOnly:!0,"aria-label":"Close chat",children:a.jsx(_,{})})]})})}),play:({canvasElement:o})=>{const e=r(o),n=e.getByRole("button",{name:"Switch chat: New chat"}),i=o.querySelector(".pf-conversation-header__actions"),s=o.querySelector(".pf-conversation-header");if(t(n).toBeEnabled(),t(e.getByText("New chat").closest("button")).toBeNull(),t(e.getByRole("button",{name:"Close chat"})).toBeEnabled(),t(i).not.toBeNull(),t(s).not.toBeNull(),!s||!i||s.clientWidth===0)return;const d=n.getBoundingClientRect(),c=i.getBoundingClientRect();t(c.top).toBeLessThan(d.bottom),t(d.right).toBeLessThanOrEqual(c.left),t(s.scrollWidth).toBeLessThanOrEqual(s.clientWidth+1),t(c.right).toBeLessThanOrEqual(s.getBoundingClientRect().right)}},w={render:()=>a.jsx(S,{onClick:()=>{},children:"New chat"}),play:({canvasElement:o})=>{const e=r(o).getByRole("button",{name:"New chat"});t(e).toBeEnabled(),e.getBoundingClientRect().height!==0&&t(e.getBoundingClientRect().height).toBe(44)}},x={args:{frameWidth:560,backgroundWork:!0},play:async({canvasElement:o})=>{const e=r(o),n=e.getByRole("tab",{name:"Recipe development — Agent working"});t(n).toBeEnabled(),await l.click(n),t(n).toHaveAttribute("aria-selected","true"),t(e.getByRole("tabpanel",{name:"Recipe development"})).toBeVisible()}},B={args:{frameWidth:560},play:async({canvasElement:o})=>{const e=r(o),n=e.getByRole("tab",{name:"Oat research"}),i=e.getByRole("tab",{name:"Recipe development"});await l.click(n),await l.keyboard("{ArrowDown}"),t(i).toHaveFocus(),t(i).toHaveAttribute("aria-selected","true"),t(e.getByRole("tabpanel",{name:"Recipe development"})).toBeVisible(),await l.keyboard("{Home}"),t(n).toHaveFocus(),await l.keyboard("{End}"),t(i).toHaveFocus()}},C={args:{hasOutput:!0}};b.parameters={...b.parameters,docs:{...b.parameters?.docs,source:{originalSource:`{
+  play: ({
+    canvasElement
+  }) => verifyMeasuredLayout(canvasElement)
+}`,...b.parameters?.docs?.source}}};g.parameters={...g.parameters,docs:{...g.parameters?.docs,source:{originalSource:`{
+  args: {
+    frameWidth: 560,
+    surface: "side-panel"
+  },
+  parameters: {
+    docs: {
+      description: {
+        story: "In light mode the chat rail and artifact counter share a secondary surface. The selected tab matches the conversation canvas. In dark mode the rail retains its translucent fill and the selected tab stays distinct."
+      }
+    }
+  },
+  play: async ({
+    canvasElement
+  }) => {
+    await verifyMeasuredLayout(canvasElement);
+    const canvas = within(canvasElement);
+    const composer = canvas.getByRole("textbox", {
+      name: "Write a message"
+    });
+    await userEvent.type(composer, "Keep this draft");
+    await userEvent.click(canvas.getByRole("button", {
+      name: "Open artifacts"
+    }));
+    expect(canvas.getByRole("button", {
+      name: "Close artifacts"
+    })).toHaveAttribute("aria-expanded", "true");
+    expect(canvas.getByRole("textbox", {
+      name: "Write a message"
+    })).toBe(composer);
+    await userEvent.click(canvas.getByRole("button", {
+      name: "Close artifacts"
+    }));
+    expect(composer).toHaveValue("Keep this draft");
+  }
+}`,...g.parameters?.docs?.source}}};y.parameters={...y.parameters,docs:{...y.parameters?.docs,source:{originalSource:`{
+  args: {
+    hasOutput: false
+  },
+  play: async ({
+    canvasElement
+  }) => {
+    const canvas = within(canvasElement);
+    const open = canvas.getByRole("button", {
+      name: "Open artifacts"
+    });
+    expect(open).toHaveAttribute("aria-expanded", "false");
+    await userEvent.click(open);
+    await expect(within(canvasElement.ownerDocument.body).getByText("No artifacts in this chat yet.")).toBeVisible();
+    expect(canvas.queryByRole("textbox", {
+      name: "Search artifacts"
+    })).toBeNull();
+  }
+}`,...y.parameters?.docs?.source}}};f.parameters={...f.parameters,docs:{...f.parameters?.docs,source:{originalSource:`{
+  render: () => <div style={{
+    width: 340,
+    maxWidth: "100%"
+  }}>
+      <ConversationHeader icon={<GradientIcon icon={MessageSquare} size="xs" />} title="New chat" titleAction={<Button variant="ghost" size="small" iconOnly aria-label="Switch chat: New chat">
+            <ChevronDown />
+          </Button>} subtitle="Sample recipe" actions={<>
+            <Button variant="ghost" size="medium" iconOnly aria-label="Artifacts">
+              <Layers />
+            </Button>
+            <Button variant="ghost" size="small" iconOnly aria-label="More actions">
+              <Ellipsis />
+            </Button>
+            <Button variant="ghost" size="small" iconOnly aria-label="Expand chat">
+              <Maximize2 />
+            </Button>
+            <Button variant="ghost" size="small" iconOnly aria-label="Close chat">
+              <X />
+            </Button>
+          </>} />
+    </div>,
+  play: ({
+    canvasElement
+  }) => {
+    const canvas = within(canvasElement);
+    const title = canvas.getByRole("button", {
+      name: "Switch chat: New chat"
+    });
+    const actions = canvasElement.querySelector<HTMLElement>(".pf-conversation-header__actions");
+    const header = canvasElement.querySelector<HTMLElement>(".pf-conversation-header");
+    expect(title).toBeEnabled();
+    expect(canvas.getByText("New chat").closest("button")).toBeNull();
+    expect(canvas.getByRole("button", {
+      name: "Close chat"
+    })).toBeEnabled();
+    expect(actions).not.toBeNull();
+    expect(header).not.toBeNull();
+    if (!header || !actions || header.clientWidth === 0) return;
+    const titleBounds = title.getBoundingClientRect();
+    const actionsBounds = actions.getBoundingClientRect();
+    expect(actionsBounds.top).toBeLessThan(titleBounds.bottom);
+    expect(titleBounds.right).toBeLessThanOrEqual(actionsBounds.left);
+    expect(header.scrollWidth).toBeLessThanOrEqual(header.clientWidth + 1);
+    expect(actionsBounds.right).toBeLessThanOrEqual(header.getBoundingClientRect().right);
+  }
+}`,...f.parameters?.docs?.source}}};w.parameters={...w.parameters,docs:{...w.parameters?.docs,source:{originalSource:`{
+  render: () => <ConversationNewChat onClick={() => undefined}>
+      New chat
+    </ConversationNewChat>,
+  play: ({
+    canvasElement
+  }) => {
+    const button = within(canvasElement).getByRole("button", {
+      name: "New chat"
+    });
+    expect(button).toBeEnabled();
+    if (button.getBoundingClientRect().height === 0) return;
+    expect(button.getBoundingClientRect().height).toBe(44);
+  }
+}`,...w.parameters?.docs?.source}}};x.parameters={...x.parameters,docs:{...x.parameters?.docs,source:{originalSource:`{
+  args: {
+    frameWidth: 560,
+    backgroundWork: true
+  },
+  play: async ({
+    canvasElement
+  }) => {
+    const canvas = within(canvasElement);
+    const busy = canvas.getByRole("tab", {
+      name: "Recipe development — Agent working"
+    });
+    expect(busy).toBeEnabled();
+    await userEvent.click(busy);
+    expect(busy).toHaveAttribute("aria-selected", "true");
+    expect(canvas.getByRole("tabpanel", {
+      name: "Recipe development"
+    })).toBeVisible();
+  }
+}`,...x.parameters?.docs?.source}}};B.parameters={...B.parameters,docs:{...B.parameters?.docs,source:{originalSource:`{
+  args: {
+    frameWidth: 560
+  },
+  play: async ({
+    canvasElement
+  }) => {
+    const canvas = within(canvasElement);
+    const first = canvas.getByRole("tab", {
+      name: "Oat research"
+    });
+    const last = canvas.getByRole("tab", {
+      name: "Recipe development"
+    });
+    await userEvent.click(first);
+    await userEvent.keyboard("{ArrowDown}");
+    expect(last).toHaveFocus();
+    expect(last).toHaveAttribute("aria-selected", "true");
+    expect(canvas.getByRole("tabpanel", {
+      name: "Recipe development"
+    })).toBeVisible();
+    await userEvent.keyboard("{Home}");
+    expect(first).toHaveFocus();
+    await userEvent.keyboard("{End}");
+    expect(last).toHaveFocus();
+  }
+}`,...B.parameters?.docs?.source}}};C.parameters={...C.parameters,docs:{...C.parameters?.docs,source:{originalSource:`{
+  args: {
+    hasOutput: true
+  }
+}`,...C.parameters?.docs?.source}}};const ma=["Playground","Narrow","EmptyArtifacts","CompactHeader","StandaloneNewChat","BackgroundActivity","KeyboardNavigation","Anatomy"];export{C as Anatomy,x as BackgroundActivity,f as CompactHeader,y as EmptyArtifacts,B as KeyboardNavigation,g as Narrow,b as Playground,w as StandaloneNewChat,ma as __namedExportsOrder,da as default};
