@@ -1,0 +1,1 @@
+import{c as n}from"./cn-M6QGW1UD.js";import{u}from"./useRender-Cbky6-8l.js";import{m as c}from"./useRenderElement-C2ZhU_H_.js";function T({variant:e="body",tone:r,weight:t,underline:o,lines:a,render:m,className:s,ref:p,...f}){return u({defaultTagName:"p",render:m,ref:p,state:{variant:e,tone:r,weight:t,underline:o,lines:a},props:c({className:n("pf-text",s)},f)})}export{T};
