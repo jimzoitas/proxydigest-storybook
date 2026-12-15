@@ -1,0 +1,5 @@
+import{j as e}from"./iframe-BIKLhLkC.js";import{useMDXComponents as s}from"./index-hhWOqLAB.js";import{M as r,a as i}from"./blocks-CuEd_yC0.js";import{s as c,a}from"./skill-document-oRyidD_U.js";import"./preload-helper-PPVm8Dsz.js";import"./index-CT5b0-Ri.js";import"./index-B8ZFGp2S.js";import"./index-B2PCJDKa.js";function n(t){const o={code:"code",p:"p",...s(),...t.components};return e.jsxs(e.Fragment,{children:[e.jsx(r,{title:"Guidance/Skills/Create Token"}),`
+`,e.jsx(o.p,{children:"Complete repository-owned design-system instructions. Current user instructions and applicable repository guidance take precedence. Inclusion here does not claim that this workflow or all its checks have been executed."}),`
+`,e.jsxs(o.p,{children:["Source: ",e.jsx(o.code,{children:"skills/create-token/SKILL.md"}),"."]}),`
+`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Digest Factory skills"}),`
+`,e.jsx(i,{options:a,children:c("skills/create-token/SKILL.md")})]})}function j(t={}){const{wrapper:o}={...s(),...t.components};return o?e.jsx(o,{...t,children:e.jsx(n,{...t})}):n(t)}export{j as default};
