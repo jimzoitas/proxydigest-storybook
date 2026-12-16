@@ -1,5 +1,0 @@
-import{j as e}from"./iframe-CS3kSfm4.js";import{useMDXComponents as t}from"./index-CXK_MsyE.js";import{M as i,a as r}from"./blocks-JxkBXz6e.js";import{s as c,a}from"./skill-document-DaVNrUA5.js";import"./preload-helper-PPVm8Dsz.js";import"./index-9EZoFpgR.js";import"./index-_S8MUjfu.js";import"./index-Dnk8TNoh.js";function n(o){const s={code:"code",p:"p",...t(),...o.components};return e.jsxs(e.Fragment,{children:[e.jsx(i,{title:"Guidance/Skills/References/Page Composition"}),`
-`,e.jsx(s.p,{children:"Complete repository-owned design-system instructions. Current user instructions and applicable repository guidance take precedence. Inclusion here does not claim that this workflow or all its checks have been executed."}),`
-`,e.jsxs(s.p,{children:["Source: ",e.jsx(s.code,{children:"skills/references/page-composition.md"}),"."]}),`
-`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Digest Factory skills"}),`
-`,e.jsx(r,{options:a,children:c("skills/references/page-composition.md")})]})}function k(o={}){const{wrapper:s}={...t(),...o.components};return s?e.jsx(s,{...o,children:e.jsx(n,{...o})}):n(o)}export{k as default};
