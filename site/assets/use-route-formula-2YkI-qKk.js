@@ -1,0 +1,1 @@
+import{a as e,z as m}from"./store-TT_ztsjj.js";import{u as l}from"./use-current-module-pfk4RiVc.js";function f(){const{formula:o}=e(m),{isFormula:r,formulaMatch:a,projectFormulaMatch:u}=l(),t=a?.params.formulaId??u?.params.formulaId;return r&&o&&o.id===t?o:void 0}export{f as u};
