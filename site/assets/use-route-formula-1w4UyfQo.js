@@ -1,0 +1,1 @@
+import{a as e,z as m}from"./store-bVqdVMHv.js";import{u as l}from"./use-current-module-BY-QDScI.js";function f(){const{formula:o}=e(m),{isFormula:r,formulaMatch:a,projectFormulaMatch:u}=l(),t=a?.params.formulaId??u?.params.formulaId;return r&&o&&o.id===t?o:void 0}export{f as u};
