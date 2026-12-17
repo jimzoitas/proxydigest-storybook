@@ -1,0 +1,1 @@
+import{a as e,z as m}from"./store-CaMeIDvV.js";import{u as l}from"./use-current-module-_pFXLttD.js";function f(){const{formula:o}=e(m),{isFormula:r,formulaMatch:a,projectFormulaMatch:u}=l(),t=a?.params.formulaId??u?.params.formulaId;return r&&o&&o.id===t?o:void 0}export{f as u};
