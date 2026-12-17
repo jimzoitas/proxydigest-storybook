@@ -1,0 +1,1 @@
+import{t as o}from"./index-Bbg_dGkF.js";import{t as n}from"./trackPosthogEvent-Un_Pdm2B.js";const s=(r,t)=>(n("error_toast_shown",{message:typeof r=="string"?r:void 0,url:window.location.href}),o.error(r,t)),f=new Proxy(o,{get(r,t,e){return t==="error"?s:Reflect.get(r,t,e)}});export{f as t};
