@@ -1,0 +1,1 @@
+@layer pf-pages{.pf-workspace-example{height:var(--group-pattern-proxy-ai-size-viewport-inset-fixed);background-color:var( --group-pattern-conversation-messages-color-fill-canvas-neutral )}.pf-workspace-example-thread{display:flex;flex-direction:column;gap:var(--group-pattern-proxy-ai-spacing-comfortable);padding:var(--group-pattern-proxy-ai-spacing-comfortable);overflow:auto}}
