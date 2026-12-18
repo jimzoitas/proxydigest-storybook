@@ -1,1 +1,0 @@
-import{r as t}from"./iframe-BmFy8gx5.js";const e=t.createContext({disabled:!1});function r(){return t.useContext(e)}export{r as u};
