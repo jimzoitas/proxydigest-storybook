@@ -1,0 +1,1 @@
+import{j as r}from"./iframe-Dmyngb4V.js";import{c as e}from"./cn-a2cGjBH1.js";function a({className:i,...o}){return r.jsx("div",{className:e("pf-dialog-field-row",i),...o})}a.__docgenInfo={description:"Pair a primary field with a shorter field in a wide dialog. Narrow screens stack in source order.",methods:[],displayName:"DialogFieldRow"};export{a as D};
