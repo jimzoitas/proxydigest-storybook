@@ -1,0 +1,5 @@
+import{j as e}from"./iframe-BLEXnZ4p.js";import{useMDXComponents as s}from"./index-CtCLVpyA.js";import{M as r,a as i}from"./blocks-Bh0qKvhP.js";import{s as c,a}from"./skill-document-C_f5e_f6.js";import"./preload-helper-PPVm8Dsz.js";import"./index-Cxzh7Uxy.js";import"./index-BoNUMCKl.js";import"./index-CQmItOW6.js";function o(t){const n={code:"code",p:"p",...s(),...t.components};return e.jsxs(e.Fragment,{children:[e.jsx(r,{title:"Guidance/Skills/References/Implementation Contract"}),`
+`,e.jsx(n.p,{children:"Complete repository-owned design-system instructions. Current user instructions and applicable repository guidance take precedence. Inclusion here does not claim that this workflow or all its checks have been executed."}),`
+`,e.jsxs(n.p,{children:["Source: ",e.jsx(n.code,{children:"skills/references/agentic-contract.md"}),"."]}),`
+`,e.jsx("a",{href:"./?path=/docs/guidance-skills-overview--docs",target:"_top",children:"Digest Factory skills"}),`
+`,e.jsx(i,{options:a,children:c("skills/references/agentic-contract.md")})]})}function k(t={}){const{wrapper:n}={...s(),...t.components};return n?e.jsx(n,{...t,children:e.jsx(o,{...t})}):o(t)}export{k as default};
