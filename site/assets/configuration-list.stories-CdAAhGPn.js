@@ -1,0 +1,111 @@
+import{j as e,r as d}from"./iframe-e4GkndCw.js";import{F as K}from"./filter-field-B2gS9EIV.js";import{S as ae,a as ie,b as re,c as se,d as oe}from"./select-S7IfQF9S.js";import{C as Z,a as $,c as le}from"./card-D3PTt-HG.js";import{T as b}from"./text-D2EZfBDo.js";import{a as ee,e as R,b as ce}from"./detail-workspace-DcBHa98y.js";import{I as ue}from"./input-DCGjcQSb.js";import{B as x}from"./button-rN-B7r-i.js";import{B as U}from"./badge-_ZWreMPJ.js";import{P as de}from"./plus-BHAc-Saa.js";import{a as me,b as pe}from"./filter-chip-B227wN5K.js";import{T as ge,a as ve,b as X,c as q,d as he,e as D}from"./table-aIigPAFd.js";import{P as ye}from"./pencil-D1fa2uJ1.js";import{X as fe}from"./x-Bq5xXUQV.js";import{a as be}from"./empty-state-illustration-C2SVhaL8.js";import"./preload-helper-PPVm8Dsz.js";import"./cn-M6QGW1UD.js";import"./clsx-B-dksMZM.js";/* empty css                    */import"./chevron-down-DKId3sxL.js";import"./createLucideIcon-Zgh6Z72Q.js";import"./floating-BNEmHnI0.js";import"./check--0k_saeu.js";import"./icon-BrtGjijC.js";import"./SelectSeparator-C9c2DcGp.js";import"./visuallyHidden-BsIGJQ4u.js";import"./useRenderElement-CIorEerc.js";import"./ListboxSeparator-DIXrbim8.js";import"./floating-ui.utils.dom-D5l3PkOu.js";import"./reason-parts-CdR_ojJS.js";import"./useIsoLayoutEffect-eQlzcyxz.js";import"./FloatingRootStore-BT8ANM8k.js";import"./useOpenChangeComplete-Dew7RMG-.js";import"./index-BrUW40lK.js";import"./index-y0pqZEJY.js";import"./useAnimationFrame-CcxU5xID.js";import"./useOnMount-B1gzZUP7.js";import"./addEventListener-C7Nm7Zds.js";import"./ReactStore-CqRh0BzA.js";import"./composite-BC1XFNjJ.js";import"./constants-BPAOrX0T.js";import"./element-Dy7Qetp6.js";import"./index-44864n22.js";import"./with-selector-DhD6NOJ8.js";import"./useTimeout-D1mTJjOu.js";import"./useTransitionStatus-ACFbRIoP.js";import"./resolveAriaLabelledBy-B8PWyL6j.js";import"./isElementDisabled-CwHw_lZC.js";import"./useControlled-0Olj_Yfb.js";import"./useValueAsRef-5aIXhhS9.js";import"./useSetFieldFocused-DbcHdtq0.js";import"./useBaseUiId-CL5lvkCs.js";import"./formatErrorMessage-ChoxhDD1.js";import"./getPseudoElementBounds-BCwzD5ad.js";import"./serializeValue-B8e3iXO-.js";import"./useValueChanged-kH9dhgK5.js";import"./useOpenInteractionType-CmqERKIh.js";import"./useTypeahead-jrsWKUn4.js";import"./useButton-Cu4NxQw5.js";import"./inertValue-BjTa_FpR.js";import"./CompositeList-CB1qCOGs.js";import"./useCompositeListItem-BCg0Z4Vw.js";import"./usePositioner-DhGL-nnj.js";import"./DirectionContext-BjWJHpT0.js";import"./useAnchoredPopupScrollLock-CULL6EoY.js";import"./clamp-DyuOe9kr.js";import"./ToolbarRootContext-Cvb1KjoM.js";import"./composite-DrRmP47D.js";import"./CSPContext-B47OFtia.js";import"./useRender-Dcr7145s.js";import"./tooltip-3mX56sGr.js";import"./tokens-BZQlh9Nq.js";import"./TooltipProvider-DuF8dQDr.js";import"./store-BNKNej4X.js";import"./safePolygon-CLyXM2LM.js";import"./useFocus-Cpp3CRHv.js";import"./usePopupHandleStore-Og020DOz.js";import"./FloatingPortalLite-DnJhP3_o.js";import"./tabs-rail-C9bCbJcD.js";import"./page-header-surface-BV_MeI18.js";import"./separator-BydK7_UQ.js";import"./Separator-Bpn8Tjjk.js";import"./Input-B5TImH9f.js";import"./indicator-Cv8H8uuS.js";import"./Button-Caiqi9EH.js";import"./loader-circle-DKYHTCU-.js";/* empty css                     */import"./toggle-OmWQa7EH.js";import"./toggle-context-DuTL8xW-.js";import"./Toggle-kuTj8kaQ.js";import"./CompositeItem-BJWGRzNn.js";import"./useCompositeItem-Dw3S5drQ.js";import"./RadioGroup-BenJVxJU.js";import"./CompositeRoot-Dv_ttyKh.js";import"./FieldItemContext-BjA4XTXF.js";import"./useAriaLabelledBy-Vjw3cl9D.js";function M({label:l,id:s,value:c,options:g,onChange:o,triggerRef:v,disabled:m}){return e.jsxs(ae,{items:g,value:c||null,disabled:m,onValueChange:a=>{a!==null&&o(a)},children:[e.jsx(ie,{ref:v,id:s,size:"small","aria-label":l,children:e.jsx(re,{})}),e.jsx(se,{children:g.map(a=>e.jsx(oe,{value:a.value,children:a.label},a.value))})]})}function ne({title:l,labels:s,value:c,scaleOptions:g,onChange:o,onSubmit:v,onCancel:m,disabled:a,submitDisabled:u,error:p,help:y}){const i=d.useId(),h=d.useRef(null);return d.useEffect(()=>{h.current?.focus()},[]),e.jsx(Z,{surface:"muted",render:e.jsx("form",{"aria-labelledby":i,onSubmit:r=>{r.preventDefault(),!a&&!u&&v()}}),children:e.jsxs($,{children:[e.jsx(b,{id:i,variant:"section-heading",render:e.jsx("h3",{}),weight:"semibold",children:l}),e.jsxs(ee,{columns:2,density:"compact",children:[e.jsx(K,{caption:s.scale,htmlFor:i+"-scale",children:e.jsx(M,{id:i+"-scale",label:s.scale,triggerRef:h,disabled:a,value:c.scale,options:g,onChange:r=>o({...c,scale:r})})}),["batch","site","name"].map(r=>e.jsx(K,{caption:s[r],htmlFor:i+r,children:e.jsx(ue,{id:i+r,size:"small",value:c[r],disabled:a,onChange:f=>o({...c,[r]:f.target.value})})},r))]}),y&&e.jsx(b,{variant:"footnote",tone:"muted",children:y}),p&&e.jsx(b,{variant:"footnote",tone:"danger",role:"alert",children:p}),e.jsxs(R,{children:[e.jsx(x,{type:"submit",size:"small",disabled:a||u,children:s.submit}),e.jsx(x,{type:"button",size:"small",emphasis:"tertiary",disabled:a,onClick:m,children:s.cancel})]})]})})}M.__docgenInfo={description:"",methods:[],displayName:"ConfigurationSelect",props:{label:{required:!0,tsType:{name:"string"},description:""},id:{required:!1,tsType:{name:"string"},description:""},value:{required:!0,tsType:{name:"string"},description:""},options:{required:!0,tsType:{name:"unknown"},description:""},onChange:{required:!0,tsType:{name:"signature",type:"function",raw:"(value: string) => void",signature:{arguments:[{type:{name:"string"},name:"value"}],return:{name:"void"}}},description:""},triggerRef:{required:!1,tsType:{name:"Ref",elements:[{name:"HTMLButtonElement"}],raw:"Ref<HTMLButtonElement>"},description:""},disabled:{required:!1,tsType:{name:"boolean"},description:""}}};ne.__docgenInfo={description:"",methods:[],displayName:"ConfigurationEditor",props:{title:{required:!0,tsType:{name:"string"},description:""},labels:{required:!0,tsType:{name:"Record",elements:[{name:"union",raw:'keyof ConfigurationDraft | "submit" | "cancel"',elements:[{name:"signature",type:"object",raw:`{
+  scale: string;
+  batch: string;
+  site: string;
+  name: string;
+}`,signature:{properties:[{key:"scale",value:{name:"string",required:!0}},{key:"batch",value:{name:"string",required:!0}},{key:"site",value:{name:"string",required:!0}},{key:"name",value:{name:"string",required:!0}}]}},{name:"literal",value:'"submit"'},{name:"literal",value:'"cancel"'}]},{name:"string"}],raw:'Record<keyof ConfigurationDraft | "submit" | "cancel", string>'},description:""},value:{required:!0,tsType:{name:"signature",type:"object",raw:`{
+  scale: string;
+  batch: string;
+  site: string;
+  name: string;
+}`,signature:{properties:[{key:"scale",value:{name:"string",required:!0}},{key:"batch",value:{name:"string",required:!0}},{key:"site",value:{name:"string",required:!0}},{key:"name",value:{name:"string",required:!0}}]}},description:""},scaleOptions:{required:!0,tsType:{name:"unknown"},description:""},onChange:{required:!0,tsType:{name:"signature",type:"function",raw:"(draft: ConfigurationDraft) => void",signature:{arguments:[{type:{name:"signature",type:"object",raw:`{
+  scale: string;
+  batch: string;
+  site: string;
+  name: string;
+}`,signature:{properties:[{key:"scale",value:{name:"string",required:!0}},{key:"batch",value:{name:"string",required:!0}},{key:"site",value:{name:"string",required:!0}},{key:"name",value:{name:"string",required:!0}}]}},name:"draft"}],return:{name:"void"}}},description:""},onSubmit:{required:!0,tsType:{name:"signature",type:"function",raw:"() => void",signature:{arguments:[],return:{name:"void"}}},description:""},onCancel:{required:!0,tsType:{name:"signature",type:"function",raw:"() => void",signature:{arguments:[],return:{name:"void"}}},description:""},disabled:{required:!1,tsType:{name:"boolean"},description:""},submitDisabled:{required:!1,tsType:{name:"boolean"},description:""},error:{required:!1,tsType:{name:"string"},description:""},help:{required:!1,tsType:{name:"string"},description:""}}};function W({title:l,headerAppearance:s,count:c,rows:g,labels:o,help:v,filter:m,actions:a,add:u,editor:p,evidenceOptions:y,disabled:i}){const h=d.useId(),r=d.useRef(null),f=d.useRef(null),k=!!p;d.useEffect(()=>{!k&&r.current&&((r.current.isConnected?r.current:f.current)?.focus({preventScroll:!0}),r.current=null)},[k]);const P=g.some(n=>n.edit||n.remove);return e.jsxs(Z,{render:e.jsx("section",{"aria-labelledby":h,"aria-busy":i||void 0}),children:[e.jsx($,{appearance:s,children:e.jsx(ce,{actions:!p&&(a||u)&&e.jsxs(R,{children:[a,u&&e.jsxs(x,{ref:f,size:"small",emphasis:"secondary",disabled:i||u.disabled,onClick:n=>{r.current=n.currentTarget,u.onClick()},children:[e.jsx(de,{"aria-hidden":!0}),u.label]})]}),children:e.jsxs(R,{children:[e.jsx(b,{id:h,render:e.jsx("h2",{}),variant:"section-heading",weight:"semibold",children:l}),e.jsx(U,{variant:"count",size:"small",children:c})]})})}),e.jsx(le,{children:e.jsxs(ee,{columns:1,density:"compact",children:[m&&m.options.length>1&&e.jsx(me,{disabled:i,"aria-label":m.label,value:m.value,onValueChange:n=>m.onChange(n),children:m.options.map(({value:n,label:E,count:C})=>e.jsxs(pe,{value:n,size:"small",children:[E,C!==void 0&&" "+C]},n))}),g.length>0?e.jsxs(ge,{"aria-label":l,children:[e.jsx(ve,{children:e.jsxs(X,{children:[e.jsx(q,{scope:"col",children:o.configuration}),e.jsx(q,{scope:"col",children:o.scaleBatch}),e.jsx(q,{scope:"col",children:o.site}),e.jsx(q,{scope:"col",children:o.evidence}),P&&e.jsx(q,{scope:"col",children:o.actions})]})}),e.jsx(he,{children:g.map(n=>e.jsxs(X,{children:[e.jsx(q,{scope:"row",children:e.jsxs(R,{children:[e.jsx(b,{variant:"footnote",tone:"muted",render:e.jsx("span",{}),children:n.code})," ",n.open?e.jsx(x,{size:"small",emphasis:"link","aria-label":n.open.label,disabled:i||n.open.disabled,onClick:n.open.onClick,children:n.name||n.open.label}):n.name]})}),e.jsxs(D,{children:[n.scaleVariant?e.jsx(U,{size:"small",variant:n.scaleVariant,children:n.scale}):n.scale," / ",n.batch||o.missing]}),e.jsx(D,{children:n.site||o.missing}),e.jsx(D,{children:n.onEvidenceChange&&y?.length?e.jsx(M,{disabled:i,value:n.evidence.value,options:y,onChange:n.onEvidenceChange,label:n.evidenceLabel??o.evidence+" "+n.code}):n.evidence.label}),P&&e.jsx(D,{children:e.jsxs(R,{children:[n.edit&&e.jsx(x,{iconOnly:!0,size:"small",emphasis:"ghost","aria-label":n.edit.label,title:n.edit.label,disabled:i||n.edit.disabled,onClick:E=>{r.current=E.currentTarget,n.edit?.onClick()},children:e.jsx(ye,{"aria-hidden":!0})}),n.remove&&e.jsx(x,{iconOnly:!0,size:"small",emphasis:"ghost",intent:"destructive","aria-label":n.remove.label,title:n.remove.label,disabled:i||n.remove.disabled,onClick:n.remove.onClick,children:e.jsx(fe,{"aria-hidden":!0})})]})})]},n.id))})]}):!p&&e.jsxs(b,{variant:"body-compact",tone:"muted",children:[e.jsx(be,{name:"collection",size:"compact"}),o.empty]}),p&&e.jsx(ne,{...p,disabled:i||p.disabled}),v&&e.jsx(b,{variant:"footnote",tone:"muted",children:v})]})})]})}W.__docgenInfo={description:"Compact records with host-controlled filters, evidence, actions and optional inline editing.",methods:[],displayName:"ConfigurationList",props:{headerAppearance:{required:!1,tsType:{name:'intersection["appearance"]',raw:'CardHeaderProps["appearance"]'},description:""},title:{required:!0,tsType:{name:"string"},description:""},count:{required:!0,tsType:{name:"number"},description:""},rows:{required:!0,tsType:{name:"unknown"},description:""},labels:{required:!0,tsType:{name:"Record",elements:[{name:"union",raw:`| "configuration"
+| "scaleBatch"
+| "site"
+| "evidence"
+| "actions"
+| "missing"
+| "empty"`,elements:[{name:"literal",value:'"configuration"'},{name:"literal",value:'"scaleBatch"'},{name:"literal",value:'"site"'},{name:"literal",value:'"evidence"'},{name:"literal",value:'"actions"'},{name:"literal",value:'"missing"'},{name:"literal",value:'"empty"'}]},{name:"string"}],raw:`Record<
+  | "configuration"
+  | "scaleBatch"
+  | "site"
+  | "evidence"
+  | "actions"
+  | "missing"
+  | "empty",
+  string
+>`},description:""},help:{required:!1,tsType:{name:"string"},description:""},filter:{required:!1,tsType:{name:"signature",type:"object",raw:`{
+  label: string;
+  value: string;
+  options: readonly (ConfigurationOption & { count?: number })[];
+  onChange: (value: string) => void;
+}`,signature:{properties:[{key:"label",value:{name:"string",required:!0}},{key:"value",value:{name:"string",required:!0}},{key:"options",value:{name:"unknown",required:!0}},{key:"onChange",value:{name:"signature",type:"function",raw:"(value: string) => void",signature:{arguments:[{type:{name:"string"},name:"value"}],return:{name:"void"}},required:!0}}]}},description:""},actions:{required:!1,tsType:{name:"ReactNode"},description:"Secondary header actions. The host manages disabled state."},add:{required:!1,tsType:{name:"signature",type:"object",raw:"{ label: string; onClick: () => void; disabled?: boolean }",signature:{properties:[{key:"label",value:{name:"string",required:!0}},{key:"onClick",value:{name:"signature",type:"function",raw:"() => void",signature:{arguments:[],return:{name:"void"}},required:!0}},{key:"disabled",value:{name:"boolean",required:!1}}]}},description:""},editor:{required:!1,tsType:{name:"union",raw:"ConfigurationEditorProps | null",elements:[{name:"signature",type:"object",raw:`{
+  title: string;
+  labels: Record<keyof ConfigurationDraft | "submit" | "cancel", string>;
+  value: ConfigurationDraft;
+  scaleOptions: readonly ConfigurationOption[];
+  onChange: (draft: ConfigurationDraft) => void;
+  onSubmit: () => void;
+  onCancel: () => void;
+  disabled?: boolean;
+  submitDisabled?: boolean;
+  error?: string;
+  help?: string;
+}`,signature:{properties:[{key:"title",value:{name:"string",required:!0}},{key:"labels",value:{name:"Record",elements:[{name:"union",raw:'keyof ConfigurationDraft | "submit" | "cancel"',elements:[{name:"signature",type:"object",raw:`{
+  scale: string;
+  batch: string;
+  site: string;
+  name: string;
+}`,signature:{properties:[{key:"scale",value:{name:"string",required:!0}},{key:"batch",value:{name:"string",required:!0}},{key:"site",value:{name:"string",required:!0}},{key:"name",value:{name:"string",required:!0}}]},required:!0},{name:"literal",value:'"submit"'},{name:"literal",value:'"cancel"'}]},{name:"string"}],raw:'Record<keyof ConfigurationDraft | "submit" | "cancel", string>',required:!0}},{key:"value",value:{name:"signature",type:"object",raw:`{
+  scale: string;
+  batch: string;
+  site: string;
+  name: string;
+}`,signature:{properties:[{key:"scale",value:{name:"string",required:!0}},{key:"batch",value:{name:"string",required:!0}},{key:"site",value:{name:"string",required:!0}},{key:"name",value:{name:"string",required:!0}}]},required:!0}},{key:"scaleOptions",value:{name:"unknown",required:!0}},{key:"onChange",value:{name:"signature",type:"function",raw:"(draft: ConfigurationDraft) => void",signature:{arguments:[{type:{name:"signature",type:"object",raw:`{
+  scale: string;
+  batch: string;
+  site: string;
+  name: string;
+}`,signature:{properties:[{key:"scale",value:{name:"string",required:!0}},{key:"batch",value:{name:"string",required:!0}},{key:"site",value:{name:"string",required:!0}},{key:"name",value:{name:"string",required:!0}}]},required:!0},name:"draft"}],return:{name:"void"}},required:!0}},{key:"onSubmit",value:{name:"signature",type:"function",raw:"() => void",signature:{arguments:[],return:{name:"void"}},required:!0}},{key:"onCancel",value:{name:"signature",type:"function",raw:"() => void",signature:{arguments:[],return:{name:"void"}},required:!0}},{key:"disabled",value:{name:"boolean",required:!1}},{key:"submitDisabled",value:{name:"boolean",required:!1}},{key:"error",value:{name:"string",required:!1}},{key:"help",value:{name:"string",required:!1}}]}},{name:"null"}]},description:""},evidenceOptions:{required:!1,tsType:{name:"unknown"},description:""},disabled:{required:!1,tsType:{name:"boolean"},description:""}}};const{expect:V,userEvent:z,within:Y}=__STORYBOOK_MODULE_TEST__,xe={configuration:"Configuration",scaleBatch:"Scale / batch",site:"Facility / line",evidence:"Evidence",actions:"Actions",missing:"Not recorded",empty:"No configurations yet. Add one for each batch size, facility or line."},je={scale:"Scale",batch:"Batch size",site:"Facility / line",name:"Name (optional)",submit:"Save",cancel:"Cancel"},J=["Benchtop","Pilot","Industrial"].map(l=>({value:l,label:l})),j=[{value:"draft",label:"Draft"},{value:"development",label:"In development"},{value:"simulated",label:"Simulated (predicted)"},{value:"validated",label:"Validated (measured)"}],Q={scale:"Benchtop",batch:"",site:"",name:""},ke=[{id:"1",code:"PC01",scale:"Benchtop",name:"Baseline",batch:"1 kg",site:"Development kitchen",evidence:j[0]},{id:"2",code:"PC02",scale:"Pilot",name:"Pilot line 1",batch:"50 kg",site:"",evidence:j[2]},{id:"3",code:"PC03",scale:"Pilot",name:"Pilot line 2",batch:"",site:"Pilot plant",evidence:j[1]}];function T({readOnly:l=!1,initialEditor:s=!1,empty:c=!1,pending:g=!1,tinted:o=!1}){const[v,m]=d.useState(!0),[a,u]=d.useState(c?[]:ke),[p,y]=d.useState("all"),[i,h]=d.useState(s?"new":null),[r,f]=d.useState(Q),[k,P]=d.useState(4),n=t=>{f(t?{scale:t.scale,batch:t.batch,site:t.site,name:t.name}:Q),h(t?.id??"new")},E=()=>{i==="new"?(u([...a,{...r,id:String(k),code:"PC"+String(k).padStart(2,"0"),evidence:j[0]}]),P(k+1)):u(a.map(t=>t.id===i?{...t,...r,evidence:j[0]}:t)),y("all"),h(null)},C=J.map(t=>({...t,count:a.filter(B=>B.scale===t.value).length})).filter(({count:t})=>t>0),N=C.some(t=>t.value===p)?p:"all",te=a.filter(t=>N==="all"||t.scale===N).map(t=>({...t,scaleVariant:t.scale==="Benchtop"?"warning":t.scale==="Pilot"?"information":"secondary",...l?{}:{edit:{label:"Edit "+t.code,onClick:()=>n(t)},remove:{label:"Remove "+t.code,onClick:()=>u(a.filter(B=>B.id!==t.id))},evidenceLabel:"Evidence for "+t.code,onEvidenceChange:B=>{const G=j.find(S=>S.value===B);G&&u(a.map(S=>S.id===t.id?{...S,evidence:G}:S))}}}));return e.jsx(W,{title:"Process configurations",headerAppearance:o?"tinted":"plain",labels:xe,count:a.length,rows:te,disabled:g,actions:l&&e.jsx(x,{size:"small",emphasis:"secondary",onClick:()=>m(t=>!t),children:v?"Hide guidance":"Show guidance"}),help:v?"Each configuration has its own evidence.":void 0,filter:C.length>1?{label:"Filter by scale",value:N,options:[{label:"All",value:"all"},...C],onChange:y}:void 0,add:l?void 0:{label:"Add configuration",onClick:()=>n()},evidenceOptions:j,editor:i?{title:i==="new"?"Add configuration":"Edit configuration",value:r,scaleOptions:J,labels:je,onChange:f,onSubmit:E,onCancel:()=>h(null),help:i==="new"?void 0:"Changing these details resets this configuration’s evidence to Draft."}:void 0})}const mt={title:"Patterns/Configuration List",component:W,tags:["autodocs"],parameters:{layout:"padded",docs:{description:{component:"A controlled list for operating configurations, with scale filtering, independent evidence states and a labelled inline editor."}}},render:()=>e.jsx(T,{})},I={},F={render:()=>e.jsx(T,{tinted:!0})},w={render:()=>e.jsx(T,{initialEditor:!0})},O={render:()=>e.jsx(T,{readOnly:!0})},_={render:()=>e.jsx(T,{empty:!0})},H={render:()=>e.jsx(T,{initialEditor:!0,pending:!0})},A={...w,globals:{viewport:{value:"mobile1",isRotated:!1}}},L={play:async({canvasElement:l})=>{const s=Y(l);await z.click(s.getByRole("radio",{name:"Pilot 2"})),await V(s.queryByRole("rowheader",{name:/PC01/})).not.toBeInTheDocument(),await z.click(s.getByRole("button",{name:"Edit PC02"}));const c=Y(s.getByRole("form",{name:"Edit configuration"}));await z.clear(c.getByRole("textbox",{name:"Batch size"})),await z.type(c.getByRole("textbox",{name:"Batch size"}),"65 kg{Enter}"),await V(s.getByRole("row",{name:/PC02.*65 kg/})).toBeInTheDocument(),await V(s.getByRole("button",{name:"Edit PC02"})).toHaveFocus()}};I.parameters={...I.parameters,docs:{...I.parameters?.docs,source:{originalSource:"{}",...I.parameters?.docs?.source}}};F.parameters={...F.parameters,docs:{...F.parameters?.docs,source:{originalSource:`{
+  render: () => <Example tinted />
+}`,...F.parameters?.docs?.source}}};w.parameters={...w.parameters,docs:{...w.parameters?.docs,source:{originalSource:`{
+  render: () => <Example initialEditor />
+}`,...w.parameters?.docs?.source}}};O.parameters={...O.parameters,docs:{...O.parameters?.docs,source:{originalSource:`{
+  render: () => <Example readOnly />
+}`,...O.parameters?.docs?.source}}};_.parameters={..._.parameters,docs:{..._.parameters?.docs,source:{originalSource:`{
+  render: () => <Example empty />
+}`,..._.parameters?.docs?.source}}};H.parameters={...H.parameters,docs:{...H.parameters?.docs,source:{originalSource:`{
+  render: () => <Example initialEditor pending />
+}`,...H.parameters?.docs?.source}}};A.parameters={...A.parameters,docs:{...A.parameters?.docs,source:{originalSource:`{
+  ...InlineEditor,
+  globals: {
+    viewport: {
+      value: "mobile1",
+      isRotated: false
+    }
+  }
+}`,...A.parameters?.docs?.source}}};L.parameters={...L.parameters,docs:{...L.parameters?.docs,source:{originalSource:`{
+  play: async ({
+    canvasElement
+  }) => {
+    const canvas = within(canvasElement);
+    await userEvent.click(canvas.getByRole("radio", {
+      name: "Pilot 2"
+    }));
+    await expect(canvas.queryByRole("rowheader", {
+      name: /PC01/
+    })).not.toBeInTheDocument();
+    await userEvent.click(canvas.getByRole("button", {
+      name: "Edit PC02"
+    }));
+    const form = within(canvas.getByRole("form", {
+      name: "Edit configuration"
+    }));
+    await userEvent.clear(form.getByRole("textbox", {
+      name: "Batch size"
+    }));
+    await userEvent.type(form.getByRole("textbox", {
+      name: "Batch size"
+    }), "65 kg{Enter}");
+    await expect(canvas.getByRole("row", {
+      name: /PC02.*65 kg/
+    })).toBeInTheDocument();
+    await expect(canvas.getByRole("button", {
+      name: "Edit PC02"
+    })).toHaveFocus();
+  }
+}`,...L.parameters?.docs?.source}}};const pt=["Configurations","TintedHeader","InlineEditor","ReadOnly","Empty","Saving","Narrow","EditAndFilter"];export{I as Configurations,L as EditAndFilter,_ as Empty,w as InlineEditor,A as Narrow,O as ReadOnly,H as Saving,F as TintedHeader,pt as __namedExportsOrder,mt as default};
