@@ -1,1 +1,0 @@
-import{p as e}from"./helpers-CDEQhHkV.js";import{l as o}from"./iframe-DZlfZxgh.js";import{f as a}from"./format-D69T2INk.js";const m="dd MMM yyyy, HH:mm";function d(r){if(!r)return null;try{return a(e(r),m)}catch(t){return o.error("[formatIngestedAt] Bad date",r,t),null}}export{d as f};
