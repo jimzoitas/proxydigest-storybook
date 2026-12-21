@@ -1,0 +1,1 @@
+@layer pf-pages{.pf-sheet-story-viewer{display:grid;gap:var(--group-surface-space-regular);padding:var(--group-surface-space-content);overflow:auto;overscroll-behavior:contain}}
