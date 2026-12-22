@@ -1,1 +1,0 @@
-import{r as e}from"./iframe-BoFvwZ_z.js";import{u as a,s as i,c as m}from"./store-DYpTDjIl.js";import{A as u}from"./enums-C4bT7X19.js";import{u as c}from"./FormulaFormContext-BxIC9Y-A.js";function A(){const t=a(),{setFormulaFormValues:o}=c();return e.useCallback(({project:r,kind:s="single"}={})=>{o({project:r,creationKind:s}),t(i(u.CREATE)),t(m())},[t,o])}export{A as u};
