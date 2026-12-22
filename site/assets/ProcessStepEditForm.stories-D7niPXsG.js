@@ -1,0 +1,44 @@
+import{i as o}from"./iframe-6aJQYJQo.js";import{G as b}from"./store-DeAiC7aG.js";import{P as v}from"./ProcessStepEditForm-BslgrNz4.js";import"./preload-helper-PPVm8Dsz.js";import"./index-BQtWxsvZ.js";import"./helpers-TxSQuXro.js";import"./constants-_pE4wszD.js";import"./format-D69T2INk.js";import"./enums-Bv4iu7vb.js";import"./schemas-C5jySIcZ.js";import"./lightbulb-S8HUXABG.js";import"./createLucideIcon-CQ1q-0TN.js";import"./scale-C4orcarJ.js";import"./flask-conical-pPjPJIFq.js";import"./square-pen-J4sYWvhh.js";import"./index-ZmUTyYfL.js";import"./index-BA9BZhRu.js";import"./index-C-S8KWs4.js";import"./comparison-chart-palette-_CWBs03y.js";import"./resolved-token-value-FJX-5wiF.js";import"./nutritionInfo.constants-D8rbvAEt.js";import"./index-DEI3UQxU.js";import"./form-provider-DfHNprR3.js";import"./numeric-defaults-sbxQajHi.js";import"./form-atr1IZIv.js";import"./slot-aMkFYSnS.js";import"./useRender-DliBtbqm.js";import"./useRenderElement-D7et4dL4.js";import"./index.esm-Dv-WhEUr.js";import"./cn-a2cGjBH1.js";import"./clsx-B-dksMZM.js";import"./label-ClppxKgy.js";import"./tooltip-core-DFwVtAif.js";import"./tooltip-KNLn6s82.js";/* empty css                 */import"./overlay-anchored-BOyXTrbY.js";import"./TooltipProvider-B1V-ZB4z.js";import"./ReactStore-B2UhPhl0.js";import"./floating-ui.utils.dom-D5l3PkOu.js";import"./addEventListener-C7Nm7Zds.js";import"./reason-parts-BhGAxPkM.js";import"./useIsoLayoutEffect-C6PZb8P5.js";import"./visuallyHidden-BsIGJQ4u.js";import"./composite-BC1XFNjJ.js";import"./constants-BPAOrX0T.js";import"./element-Dy7Qetp6.js";import"./index-DZENkl8T.js";import"./with-selector-BBzbTPyh.js";import"./FloatingRootStore-si7KNqLd.js";import"./useOpenChangeComplete-CdjPkcCj.js";import"./useAnimationFrame-irYD2pR_.js";import"./useOnMount-DDC98N_5.js";import"./useTimeout-B5lX-Yg8.js";import"./useTransitionStatus-jtUCUGUd.js";import"./store-Cx75Au8_.js";import"./formatErrorMessage-ChoxhDD1.js";import"./useValueAsRef-DDHfkRFG.js";import"./useBaseUiId-DPksKcA3.js";import"./safePolygon-DQXZAMnf.js";import"./useFocus-BCGfL4dg.js";import"./usePopupHandleStore-BOLiAcdV.js";import"./FloatingPortalLite-BBW5V3zU.js";import"./usePositioner-BjDsCLNo.js";import"./DirectionContext-Dc_f6m_M.js";import"./as-child-button-DAh54Jji.js";import"./overlay-events-CcaDVlGI.js";/* empty css                            */import"./PopoverPopup-DF1c07pt.js";import"./useButton-Bmx4PVjf.js";import"./useTriggerFocusGuards-ChZSF4DZ.js";import"./useOpenInteractionType-CO5m0zza.js";import"./useValueChanged-DHlkswCE.js";import"./inertValue-DqTmWVuO.js";import"./useTriggerSwitchTransition-tphvh3BZ.js";import"./useAnchoredPopupScrollLock-DrWMgmnv.js";import"./composite-DrRmP47D.js";import"./ToolbarRootContext-D7b2Td1H.js";import"./PreviewCardPopup-C_IzyAml.js";import"./use-group-length-ZeNJhO60.js";import"./circle-question-mark-Yazj96F0.js";import"./triangle-alert-rshxGSFW.js";import"./input-BiVetN8x.js";import"./field-presentation-19Ai8SRP.js";/* empty css                    */import"./textarea-autosize-B1OZTrmp.js";import"./textarea-autosize-C6OguB-E.js";import"./form-context-DSjDkeie.js";import"./button-mOJWXdWz.js";import"./index-B8k91cqS.js";import"./Indicator-hpzsVcFd.js";import"./Button-B2yQw94D.js";import"./loader-circle-NgcDMdpu.js";import"./useReportStepDraft-DBc0cdhJ.js";import"./useTranslation-BHxeYogv.js";import"./x--26pp938.js";import"./check-DME-va1N.js";const{expect:t,fn:l,userEvent:a,waitFor:u,within:d}=__STORYBOOK_MODULE_TEST__,g={id:"step-73",name:"Mix ingredients",description:"Combine until smooth.",order:1,formulaId:"recipe-17"},ie={title:"Product examples/Recipes/Processing Step Edit Form",id:"modules-recipes-processing-step-edit-form",component:v,tags:["autodocs"],parameters:{layout:"padded",docs:{description:{component:"The actual processing-step edit form. The two 24px square actions use the shared icon-sm size with zero horizontal inset; the former text-button inset cramped their icons. Validation, unsaved draft reporting, save/cancel handlers and saving guards remain the production implementation."}}},args:{activeProcessStep:g,stepId:73,isLoading:!1,onSubmit:l(),onCancel:l()},argTypes:{activeProcessStep:{control:!1},onSubmit:{control:!1},onCancel:{control:!1}}},r={play:async({canvasElement:n,args:e})=>{const p=d(n),s=p.getByRole("button",{name:o.t("formula:processStep.saveAriaLabel")}),m=p.getByRole("button",{name:o.t("formula:processStep.cancelAriaLabel")});await t(s).toHaveClass("pf-button--icon-small"),await t(m).toHaveAttribute("type","button");const c=p.getByLabelText(o.t("formula:processStep.stepNameLabel"));await a.clear(c),await a.type(c,"Mix slowly"),await u(()=>t(b().getState().formula.formulaProcessSteps.stepDrafts.length).toBeGreaterThan(0)),await a.click(s),await u(()=>t(e.onSubmit).toHaveBeenCalledWith({id:"73",name:"Mix slowly",description:"Combine until smooth."})),await a.click(m),await t(e.onCancel).toHaveBeenCalledOnce()}},i={args:{isLoading:!0},play:async({canvasElement:n})=>{const e=d(n);await t(e.getByRole("button",{name:o.t("formula:processStep.saveAriaLabel")})).toBeDisabled(),await t(e.getByRole("button",{name:o.t("formula:processStep.cancelAriaLabel")})).toBeDisabled(),await t(e.getByLabelText(o.t("formula:processStep.stepNameLabel"))).toBeDisabled()}};r.parameters={...r.parameters,docs:{...r.parameters?.docs,source:{originalSource:`{
+  play: async ({
+    canvasElement,
+    args
+  }) => {
+    const canvas = within(canvasElement);
+    const save = canvas.getByRole("button", {
+      name: i18n.t("formula:processStep.saveAriaLabel")
+    });
+    const cancel = canvas.getByRole("button", {
+      name: i18n.t("formula:processStep.cancelAriaLabel")
+    });
+    await expect(save).toHaveClass("pf-button--icon-small");
+    await expect(cancel).toHaveAttribute("type", "button");
+    const input = canvas.getByLabelText(i18n.t("formula:processStep.stepNameLabel"));
+    await userEvent.clear(input);
+    await userEvent.type(input, "Mix slowly");
+    await waitFor(() => expect(getCurrentStoryStore().getState().formula.formulaProcessSteps.stepDrafts.length).toBeGreaterThan(0));
+    await userEvent.click(save);
+    await waitFor(() => expect(args.onSubmit).toHaveBeenCalledWith({
+      id: "73",
+      name: "Mix slowly",
+      description: "Combine until smooth."
+    }));
+    await userEvent.click(cancel);
+    await expect(args.onCancel).toHaveBeenCalledOnce();
+  }
+}`,...r.parameters?.docs?.source}}};i.parameters={...i.parameters,docs:{...i.parameters?.docs,source:{originalSource:`{
+  args: {
+    isLoading: true
+  },
+  play: async ({
+    canvasElement
+  }) => {
+    const canvas = within(canvasElement);
+    await expect(canvas.getByRole("button", {
+      name: i18n.t("formula:processStep.saveAriaLabel")
+    })).toBeDisabled();
+    await expect(canvas.getByRole("button", {
+      name: i18n.t("formula:processStep.cancelAriaLabel")
+    })).toBeDisabled();
+    await expect(canvas.getByLabelText(i18n.t("formula:processStep.stepNameLabel"))).toBeDisabled();
+  }
+}`,...i.parameters?.docs?.source}}};const ne=["Editable","Saving"];export{r as Editable,i as Saving,ne as __namedExportsOrder,ie as default};
