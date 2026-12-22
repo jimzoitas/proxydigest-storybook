@@ -1,0 +1,53 @@
+import{j as e}from"./iframe-BuBpzDvS.js";import{aK as t,aL as c,W as r}from"./store-lzClgZrl.js";import{S as m}from"./SourcesSidebar-QL3d_4Cv.js";import"./preload-helper-PPVm8Dsz.js";import"./index-BQtWxsvZ.js";import"./helpers-DyLqZDdx.js";import"./constants-_pE4wszD.js";import"./format-D69T2INk.js";import"./enums-H3yFCdBU.js";import"./schemas-C5jySIcZ.js";import"./lightbulb-DZfF2Q6b.js";import"./createLucideIcon-BZ7_jfIq.js";import"./scale-BXZ3W8xn.js";import"./flask-conical-sjqkCDwB.js";import"./square-pen-Be6_XkUH.js";import"./index-DuA7I6f6.js";import"./index-D0K21GVz.js";import"./index-CTfe6G0m.js";import"./comparison-chart-palette-_CWBs03y.js";import"./resolved-token-value-FJX-5wiF.js";import"./nutritionInfo.constants-D8rbvAEt.js";import"./numeric-defaults-sbxQajHi.js";import"./source-basic-Bh2acunR.js";import"./source-DPk5luAI.js";import"./hover-card-CDNqI7Wh.js";/* empty css                 */import"./overlay-anchored-Cc5PLj-n.js";import"./slot-DSTO960Y.js";import"./useRender-Q6eYJPtB.js";import"./useRenderElement-C2WvAVnQ.js";import"./TooltipProvider-BSI4x0Q3.js";import"./ReactStore-N_lIcZ-s.js";import"./floating-ui.utils.dom-D5l3PkOu.js";import"./addEventListener-C7Nm7Zds.js";import"./reason-parts-D_7mQDEo.js";import"./useIsoLayoutEffect-DXPn9dMp.js";import"./visuallyHidden-BsIGJQ4u.js";import"./composite-BC1XFNjJ.js";import"./constants-BPAOrX0T.js";import"./element-Dy7Qetp6.js";import"./index-Chd-2thY.js";import"./with-selector-BR3WmcgA.js";import"./FloatingRootStore-C9FBYVkv.js";import"./useOpenChangeComplete-FDHkp7QX.js";import"./useAnimationFrame-LQxPm92K.js";import"./useOnMount-DKZVvW9H.js";import"./useTimeout-AcloYaQt.js";import"./useTransitionStatus-KCRSJOyL.js";import"./store-DVP3lozj.js";import"./formatErrorMessage-ChoxhDD1.js";import"./useValueAsRef-D_JVqE7y.js";import"./useBaseUiId-Dimhuu4E.js";import"./safePolygon-n2u5Js8_.js";import"./useFocus-CFEu7HIJ.js";import"./usePopupHandleStore-C4Kdi5-w.js";import"./FloatingPortalLite-DPinHuTs.js";import"./usePositioner-CM3p_3WY.js";import"./DirectionContext-DU6JF2QK.js";import"./as-child-button-DddG5qq9.js";import"./overlay-events-DTFhvKZO.js";/* empty css                            */import"./PopoverPopup-CApspqaZ.js";import"./useButton-u-_sfZP0.js";import"./useTriggerFocusGuards-CHNcGK8P.js";import"./useOpenInteractionType-Ca1nZG78.js";import"./useValueChanged-BbuOe7Cs.js";import"./inertValue-BC3MRRHz.js";import"./useTriggerSwitchTransition-Dp4upla0.js";import"./useAnchoredPopupScrollLock-CRvlrWsS.js";import"./composite-DrRmP47D.js";import"./ToolbarRootContext-DPERS-JZ.js";import"./PreviewCardPopup-CV2Dt-Cf.js";import"./use-group-length-Bd_xxf5e.js";import"./cn-a2cGjBH1.js";import"./clsx-B-dksMZM.js";import"./Typography-DjW-qTMN.js";import"./tooltip-BvzMNTW_.js";import"./useTranslation-SsWX9DAo.js";import"./aiAssistant.selectors-jUUH2BKn.js";import"./panel-left-open-BwjTPIEM.js";const a=(o={})=>c({reducer:{aiAssistant:(u={showSources:!0,assistantScope:r.enum.regulatory_agent,conversation:{[r.enum.regulatory_agent]:{sources:[]}},...o})=>u,feedback:(u={isFeedbackSideSheetOpen:!1})=>u}}),Uo={title:"Product examples/AiAssistant/SourcesSidebar",id:"aiassistant-sourcessidebar",component:m,parameters:{layout:"padded"},tags:["autodocs"],decorators:[o=>e.jsx("div",{className:"pf-story-ai-assistant-sources-sidebar-viewport",children:e.jsx(o,{})})]},i={decorators:[o=>e.jsx(t,{store:a({conversation:{[r.enum.regulatory_agent]:{sources:[]}}}),children:e.jsx(o,{})})]},s={decorators:[o=>e.jsx(t,{store:a({conversation:{[r.enum.regulatory_agent]:{sources:[["1","FDA Food Labeling Guide","https://www.fda.gov/food/guidance-regulation-food-and-dietary-supplements/food-labeling-guide"],["2","EU Regulation 1169/2011","https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169"],["3","Codex Alimentarius Guidelines","https://www.codexalimentarius.org/"]]}}}),children:e.jsx(o,{})})]},n={decorators:[o=>e.jsx(t,{store:a({conversation:{[r.enum.regulatory_agent]:{sources:[["1","FDA Food Labeling Guide","https://www.fda.gov/food/guidance-regulation-food-and-dietary-supplements/food-labeling-guide"],["2","EU Regulation 1169/2011 on Food Information","https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169"],["3","Codex Alimentarius - General Standard for Food Additives","https://www.codexalimentarius.org/"],["4","FDA Nutrition Labeling Requirements","https://www.fda.gov/food/nutrition-facts-label"],["5","EFSA Scientific Opinion on Food Additives","https://www.efsa.europa.eu/en/topics/topic/food-additives"],["6","FDA Allergen Labeling Requirements","https://www.fda.gov/food/food-labeling-nutrition/food-allergies"],["7","EU Novel Food Regulation 2015/2283","https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015R2283"],["8","FDA GRAS Substances Database","https://www.fda.gov/food/generally-recognized-safe-gras/gras-substances-scogs-database"]]}}}),children:e.jsx(o,{})})]},p={decorators:[o=>e.jsx(t,{store:a({showSources:!1,conversation:{[r.enum.regulatory_agent]:{sources:[["1","FDA Food Labeling Guide","https://www.fda.gov/"],["2","EU Regulation 1169/2011","https://eur-lex.europa.eu/"]]}}}),children:e.jsx(o,{})})]},d={decorators:[o=>e.jsx(t,{store:a({showSources:!0,conversation:{[r.enum.regulatory_agent]:{sources:null}}}),children:e.jsx(o,{})})]};i.parameters={...i.parameters,docs:{...i.parameters?.docs,source:{originalSource:`{
+  decorators: [Story => <Provider store={createMockStore({
+    conversation: {
+      [WebSocketScopeSchema.enum.regulatory_agent]: {
+        sources: []
+      }
+    }
+  })}>
+        <Story />
+      </Provider>]
+}`,...i.parameters?.docs?.source}}};s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{
+  decorators: [Story => <Provider store={createMockStore({
+    conversation: {
+      [WebSocketScopeSchema.enum.regulatory_agent]: {
+        sources: [["1", "FDA Food Labeling Guide", "https://www.fda.gov/food/guidance-regulation-food-and-dietary-supplements/food-labeling-guide"], ["2", "EU Regulation 1169/2011", "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169"], ["3", "Codex Alimentarius Guidelines", "https://www.codexalimentarius.org/"]]
+      }
+    }
+  })}>
+        <Story />
+      </Provider>]
+}`,...s.parameters?.docs?.source}}};n.parameters={...n.parameters,docs:{...n.parameters?.docs,source:{originalSource:`{
+  decorators: [Story => <Provider store={createMockStore({
+    conversation: {
+      [WebSocketScopeSchema.enum.regulatory_agent]: {
+        sources: [["1", "FDA Food Labeling Guide", "https://www.fda.gov/food/guidance-regulation-food-and-dietary-supplements/food-labeling-guide"], ["2", "EU Regulation 1169/2011 on Food Information", "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169"], ["3", "Codex Alimentarius - General Standard for Food Additives", "https://www.codexalimentarius.org/"], ["4", "FDA Nutrition Labeling Requirements", "https://www.fda.gov/food/nutrition-facts-label"], ["5", "EFSA Scientific Opinion on Food Additives", "https://www.efsa.europa.eu/en/topics/topic/food-additives"], ["6", "FDA Allergen Labeling Requirements", "https://www.fda.gov/food/food-labeling-nutrition/food-allergies"], ["7", "EU Novel Food Regulation 2015/2283", "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015R2283"], ["8", "FDA GRAS Substances Database", "https://www.fda.gov/food/generally-recognized-safe-gras/gras-substances-scogs-database"]]
+      }
+    }
+  })}>
+        <Story />
+      </Provider>]
+}`,...n.parameters?.docs?.source}}};p.parameters={...p.parameters,docs:{...p.parameters?.docs,source:{originalSource:`{
+  decorators: [Story => <Provider store={createMockStore({
+    showSources: false,
+    conversation: {
+      [WebSocketScopeSchema.enum.regulatory_agent]: {
+        sources: [["1", "FDA Food Labeling Guide", "https://www.fda.gov/"], ["2", "EU Regulation 1169/2011", "https://eur-lex.europa.eu/"]]
+      }
+    }
+  })}>
+        <Story />
+      </Provider>]
+}`,...p.parameters?.docs?.source}}};d.parameters={...d.parameters,docs:{...d.parameters?.docs,source:{originalSource:`{
+  decorators: [Story => <Provider store={createMockStore({
+    showSources: true,
+    conversation: {
+      [WebSocketScopeSchema.enum.regulatory_agent]: {
+        sources: null
+      }
+    }
+  })}>
+        <Story />
+      </Provider>]
+}`,...d.parameters?.docs?.source}}};const qo=["Empty","WithFewSources","WithManySources","Hidden","NoSourcesAvailable"];export{i as Empty,p as Hidden,d as NoSourcesAvailable,s as WithFewSources,n as WithManySources,qo as __namedExportsOrder,Uo as default};
