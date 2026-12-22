@@ -1,1 +1,0 @@
-import{c as d}from"./cn-M6QGW1UD.js";import{u as f}from"./useRender-D5bMo02X.js";function p({appearance:a="mesh",className:e,render:r,ref:s,...o}){return f({defaultTagName:"div",render:r,ref:s,props:{...o,className:d(a!=="plain"&&"pf-page-header-surface",e),"data-appearance":a==="plain"?void 0:a}})}export{p as P};
