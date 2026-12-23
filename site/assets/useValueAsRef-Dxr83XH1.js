@@ -1,1 +1,0 @@
-import{a as r}from"./useIsoLayoutEffect-Ui0tavza.js";import{a as n}from"./useRenderElement-BopUc8DD.js";function o(e){const t=n(f,e).current;return t.next=e,r(t.effect),t}function f(e){const t={current:e,next:e,effect:()=>{t.current=t.next}};return t}export{o as u};
