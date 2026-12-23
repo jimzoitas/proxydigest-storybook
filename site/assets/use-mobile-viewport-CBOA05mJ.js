@@ -1,0 +1,1 @@
+import{r as n}from"./iframe-jAnSH5Tf.js";function c(e){return n.useSyncExternalStore(e?o:i,()=>e&&window.matchMedia(r).matches,()=>!1)}function o(e){const t=window.matchMedia(r);return t.addEventListener("change",e),()=>t.removeEventListener("change",e)}function i(){return()=>{}}const r="(max-width: 767px)";export{c as u};
